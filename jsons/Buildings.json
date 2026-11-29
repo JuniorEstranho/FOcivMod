@@ -23,7 +23,7 @@
 		"cost": 26,
 		"hurryCostModifier": 10,
 		"maintenance": 1,
-		"uniques": ["Population starts grown", "Only available <for [Race: Homunculus] Civilizations>", "Destroyed when the city is captured"]
+		"uniques": ["Comment [Population starts grown]", "Only available <for [Race: Homunculus] Civilizations>", "[+1] population [in this city]", "Destroyed when the city is captured"]
 	},
 	{
 		"name": "Breeders",
@@ -34,7 +34,7 @@
 		"cost": 30,
 		"hurryCostModifier": 10,
 		"maintenance": 1,
-		"uniques": ["Population starts grown", "Only available <for [Race: Homunculus] Civilizations>", "Destroyed when the city is captured"]
+		"uniques": ["Population starts grown", "Only available <for [Race: Homunculus] Civilizations>", "[+1] population [in this city]", "Destroyed when the city is captured"]
 	},
 	{
 		"name": "Stele",
@@ -66,7 +66,8 @@
 		"name": "Garden",
 		"food": 1,
 		"culture": 1,
-		"cost": 40,
+		"cost": 50,
+		"hurryCostModifier": 25,
 		"maintenance": 1,
 		"uniques": ["Must be next to [Fresh water]", "Destroyed when the city is captured"],
 		"requiredTech": "Polytheism"
@@ -153,7 +154,7 @@
 	},
 	{
 		"name": "Public Courthouse",
-		"uniqueTo": "Maleh",
+		"uniqueTo": "Salaimale",
 		"replaces": "Courthouse",
 		"happiness": 3,
 		"cost": 50,
@@ -207,7 +208,7 @@
 		"name": "Harbor",
 		"maintenance": 2,
 		"hurryCostModifier": 25,
-		"uniques": ["Connects trade routes over water","[+1 Production, +1 Gold] from [Water resource] tiles [in this city", "Must be next to [Coast]"],
+		"uniques": ["Connects trade routes over water","[+1 Production, +1 Gold] from [Water resource] tiles [in this city]", "Must be next to [Coast]"],
 		"requiredTech": "Compass"
 	},
 	{
@@ -239,7 +240,7 @@
 		"name": "Seaport",
 		"maintenance": 2,
 		"hurryCostModifier": 25,
-		"uniques": ["[+1 Production, +1 Gold] from [Water resource] tiles [in this city", "Must be next to [Coast]"],
+		"uniques": ["[+1 Production, +1 Gold] from [Water resource] tiles [in this city]", "Must be next to [Coast]"],
 		"requiredBuilding": "Harbor",
 		"requiredTech": "Navigation"
 	},
