@@ -23,6 +23,29 @@
     }
   },
   {
+    "name": "Brutus I",
+    "production": 5,
+    "food": 4,
+    "gold": 6,
+    "science": 4,
+    "culture": 4, 
+    "happiness": 6, 
+    "faith": 3,
+    "military": 7,
+    "aggressive": 8,
+    "declareWar": 8,
+    "commerce": 5,
+    "diplomacy": 5,
+    "loyal": 5,
+    "expansion": 7,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Piety": 5,
+      "Honor": 6,
+      "Barbary": 7
+    }
+  },
+  {
     "name": "Elohim",
     "production": 5,
     "food": 4,
@@ -69,6 +92,29 @@
     }
   },
   {
+    "name": "Isodwa",
+    "production": 5,
+    "food": 6,
+    "gold": 6,
+    "science": 6,
+    "culture": 5, 
+    "happiness": 4, 
+    "faith": 5,
+    "military": 7,
+    "aggressive": 6,
+    "declareWar": 7,
+    "commerce": 6,
+    "diplomacy": 5,
+    "loyal": 3,
+    "expansion": 7,
+    "denounceWillingness": 5,
+    "priorities": {
+      "Piety": 4,
+      "Honor": 6,
+      "Barbary": 6
+    }
+  },
+  {
     "name": "Jeremiah I",
     "production": 5,
     "food": 5,
@@ -111,6 +157,52 @@
     "priorities": {
       "Piety": 8,
       "Honor": 3,
+      "Barbary": 4
+    }
+  },
+  {
+    "name": "Osman",
+    "production": 4,
+    "food": 3,
+    "gold": 5,
+    "science": 5,
+    "culture": 6, 
+    "happiness": 5, 
+    "faith": 6,
+    "military": 6,
+    "aggressive": 5,
+    "declareWar": 4,
+    "commerce": 7,
+    "diplomacy": 6,
+    "loyal": 5,
+    "expansion": 5,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Piety": 7,
+      "Honor": 5,
+      "Barbary": 3
+    }
+  },
+  {
+    "name": "Watson",
+    "production": 5,
+    "food": 4,
+    "gold": 5,
+    "science": 6,
+    "culture": 4, 
+    "happiness": 5, 
+    "faith": 4,
+    "military": 6,
+    "aggressive": 5,
+    "declareWar": 5,
+    "commerce": 6,
+    "diplomacy": 7,
+    "loyal": 5,
+    "expansion": 7,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Piety": 7,
+      "Honor": 6,
       "Barbary": 4
     }
   }
