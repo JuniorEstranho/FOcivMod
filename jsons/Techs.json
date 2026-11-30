@@ -2,8 +2,8 @@
   {
     "columnNumber": 0,
     "era": "Ancient era",
-    "buildingCost": 25,
-    "wonderCost": 50,
+    "buildingCost": 30,
+    "wonderCost": 60,
     "techCost": 185,
     "techs": [
       {
@@ -16,8 +16,8 @@
   {
     "columnNumber": 1,
     "era": "Ancient era",
-    "buildingCost": 25,
-    "wonderCost": 50,
+    "buildingCost": 30,
+    "wonderCost": 60,
     "techCost": 185,
     "techs": [
       {
@@ -57,7 +57,7 @@
       {
         "name": "Sailing",
         "row": 1,
-        "prerequisites": ["Fishing","Numbers"]
+        "prerequisites": ["Fishing"]
       },
       {
         "name": "Animal Husbandry",
@@ -121,7 +121,7 @@
   {
     "columnNumber": 4,
     "era": "Classical era",
-    "buildingCost": 35,
+    "buildingCost": 40,
     "wonderCost": 60,
     "techCost": 200,
     "techs": [
@@ -132,17 +132,17 @@
       },
       {
         "name": "Horseback Riding",
-        "row": 6,
+        "row": 3,
         "prerequisites": ["The Wheel"]
       },
       {
         "name": "Philosophy",
-        "row": 7,
+        "row": 5,
         "prerequisites": ["Writing"]
       },
       {
         "name": "Guilds",
-        "row": 8,
+        "row": 7,
         "prerequisites": ["Currency"]
       },
       {
@@ -156,8 +156,8 @@
   {
     "columnNumber": 5,
     "era": "Medieval era",
-    "buildingCost": 45,
-    "wonderCost": 70,
+    "buildingCost": 40,
+    "wonderCost": 60,
     "techCost": 225,
     "techs": [
       {
@@ -167,22 +167,27 @@
       },
       {
         "name": "Civil Service",
-        "row": 5,
+        "row": 2,
         "prerequisites": ["Horseback Riding"]
       },
       {
         "name": "Drama and Poetry",
-        "row": 7,
+        "row": 4,
+        "prerequisites": ["Philosophy"]
+      },
+      {
+        "name": "Theology",
+        "row": 5,
         "prerequisites": ["Philosophy"]
       },
       {
         "name": "Banking",
-        "row": 8,
+        "row": 7,
         "prerequisites": ["Guilds"]
       },
       {
         "name": "Bronze Working",
-        "row": 9,
+        "row": 8,
         "prerequisites": ["Engineering"]
       }
     ]
@@ -190,31 +195,31 @@
   {
     "columnNumber": 6,
     "era": "Medieval era",
-    "buildingCost": 45,
-    "wonderCost": 70,
+    "buildingCost": 40,
+    "wonderCost": 60,
     "techCost": 225,
     "techs": [
       {
         "name": "Navigation",
-        "row": 3,
+        "row": 1,
         "prerequisites": ["Astronomy"]
         "uniques": ["[+1] Sight <for [Embarked] units>"]
       },
       {
         "name": "Chivalry",
-        "row": 6,
-        "prerequisites": ["Civil Service","Drama and Poetry"]
+        "row": 3,
+        "prerequisites": ["Civil Service", "Drama and Poetry"]
       },
       {
         "name": "Education",
-        "row": 7,
-        "prerequisites": ["Drama and Poetry", "Banking"],
+        "row": 6,
+        "prerequisites": ["Theology", "Banking"],
         "uniques": ["Enables conversion of city production to [Science]",
           "Enables Research agreements <Civilopedia link [Tutorials/Research Agreements]>"]
       },
       {
         "name": "Metal Casting",
-        "row": 9,
+        "row": 7,
         "prerequisites": ["Bronze Working"]
       }
     ]
@@ -222,8 +227,8 @@
   {
     "columnNumber": 7,
     "era": "Medieval era",
-    "buildingCost": 45,
-    "wonderCost": 70,
+    "buildingCost": 40,
+    "wonderCost": 60,
     "techCost": 225,
     "techs": [
       {
