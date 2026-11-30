@@ -26,11 +26,6 @@
         "prerequisites": ["Agriculture"]
       },
       {
-        "name": "Numbers",
-        "row": 3,
-        "prerequisites": ["Agriculture"]
-      },
-      {
         "name": "Trapping",
         "row": 6,
         "prerequisites": ["Agriculture"],
@@ -65,30 +60,24 @@
         "prerequisites": ["Fishing","Numbers"]
       },
       {
-        "name": "Mathematics",
-        "row": 3,
-        "prerequisites": ["Numbers"]
-      },
-      {
-        "name": "Alphabet",
-        "row": 5,
-        "prerequisites": ["Numbers"],
-        "uniques": ["Enables establishment of embassies"]
-      },
-      {
         "name": "Animal Husbandry",
-        "row": 6,
+        "row": 3,
         "prerequisites": ["Trapping"],
       },
       {
         "name": "Polytheism",
-        "row": 8,
+        "row": 5,
         "prerequisites": ["Mysticism"]
+      },
+      {
+        "name": "Mathematics",
+        "row": 9,
+        "prerequisites": ["Pottery"]
       },
       {
         "name": "Masonry",
         "row": 10,
-        "prerequisites": ["Mining","Pottery"]
+        "prerequisites": ["Mining"]
       }
     ]
   },
@@ -106,25 +95,21 @@
         "uniques": ["Enables embarkation for land units"]
       },
       {
-        "name": "Currency",
-        "row": 4,
-        "prerequisites": ["Mathematics"],
-        "uniques": ["Enables conversion of city production to [Gold]"]
-      },
-      {
-        "name": "Writing",
-        "row": 5,
-        "prerequisites": ["Alphabet"]
-      },
-      {
         "name": "The Wheel",
-        "row": 6,
+        "row": 5,
         "prerequisites": ["Animal Husbandry"]
       },
       {
-        "name": "Philosophy",
-        "row": 8,
-        "prerequisites": ["Polytheism"]
+        "name": "Writing",
+        "row": 7,
+        "prerequisites": ["Mathematics", "Polytheism"],
+        "uniques": ["Enables establishment of embassies"]
+      },
+      {
+        "name": "Currency",
+        "row": 9,
+        "prerequisites": ["Mathematics"],
+        "uniques": ["Enables conversion of city production to [Gold]"]
       },
       {
         "name": "Construction",
@@ -146,28 +131,23 @@
         "prerequisites": ["Optics"],
       },
       {
-        "name": "Guilds",
-        "row": 4,
-        "prerequisites": ["Currency"]
-      },
-      {
-        "name": "Drama and Poetry",
-        "row": 5,
-        "prerequisites": ["Writing"]
-      },
-      {
         "name": "Horseback Riding",
         "row": 6,
         "prerequisites": ["The Wheel"]
       },
       {
-        "name": "Theology",
+        "name": "Philosophy",
+        "row": 7,
+        "prerequisites": ["Writing"]
+      },
+      {
+        "name": "Guilds",
         "row": 8,
-        "prerequisites": ["Philosophy"]
+        "prerequisites": ["Currency"]
       },
       {
         "name": "Engineering",
-        "row": 10,
+        "row": 9,
         "prerequisites": ["Construction"],
         "uniques": ["Roads connect tiles across rivers"]
       }
@@ -187,17 +167,22 @@
       },
       {
         "name": "Civil Service",
-        "row": 4,
-        "prerequisites": ["Guilds","Drama and Poetry"]
+        "row": 5,
+        "prerequisites": ["Horseback Riding"]
+      },
+      {
+        "name": "Drama and Poetry",
+        "row": 7,
+        "prerequisites": ["Philosophy"]
       },
       {
         "name": "Banking",
-        "row": 6,
-        "prerequisites": ["Guilds","Horseback Riding"]
+        "row": 8,
+        "prerequisites": ["Guilds"]
       },
       {
         "name": "Bronze Working",
-        "row": 10,
+        "row": 9,
         "prerequisites": ["Engineering"]
       }
     ]
@@ -211,25 +196,25 @@
     "techs": [
       {
         "name": "Navigation",
-        "row": 1,
+        "row": 3,
         "prerequisites": ["Astronomy"]
         "uniques": ["[+1] Sight <for [Embarked] units>"]
       },
       {
         "name": "Chivalry",
-        "row": 5,
-        "prerequisites": ["Civil Service","Banking"]
+        "row": 6,
+        "prerequisites": ["Civil Service","Drama and Poetry"]
       },
       {
         "name": "Education",
         "row": 7,
-        "prerequisites": ["Theology","Civil Service"],
+        "prerequisites": ["Drama and Poetry", "Banking"],
         "uniques": ["Enables conversion of city production to [Science]",
           "Enables Research agreements <Civilopedia link [Tutorials/Research Agreements]>"]
       },
       {
         "name": "Metal Casting",
-        "row": 10,
+        "row": 9,
         "prerequisites": ["Bronze Working"]
       }
     ]
