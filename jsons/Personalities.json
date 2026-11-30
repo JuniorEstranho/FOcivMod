@@ -23,6 +23,29 @@
     }
   },
   {
+    "name": "Bharma",
+    "production": 5,
+    "food": 6,
+    "gold": 6,
+    "science": 4,
+    "culture": 5, 
+    "happiness": 7, 
+    "faith": 6,
+    "military": 6,
+    "aggressive": 4,
+    "declareWar": 6,
+    "commerce": 7,
+    "diplomacy": 6,
+    "loyal": 6,
+    "expansion": 6,
+    "denounceWillingness": 7,
+    "priorities": {
+      "Piety": 8,
+      "Honor": 5,
+      "Barbary": 5
+    }
+  },
+  {
     "name": "Brutus I",
     "production": 5,
     "food": 4,
@@ -66,6 +89,29 @@
       "Piety": 6,
       "Honor": 7,
       "Barbary": 4
+    }
+  },
+  {
+    "name": "Icarus",
+    "production": 4,
+    "food": 5,
+    "gold": 4,
+    "science": 5,
+    "culture": 4, 
+    "happiness": 5, 
+    "faith": 3,
+    "military": 8,
+    "aggressive": 6,
+    "declareWar": 7,
+    "commerce": 5,
+    "diplomacy": 5,
+    "loyal": 6,
+    "expansion": 8,
+    "denounceWillingness": 5,
+    "priorities": {
+      "Piety": 5,
+      "Honor": 7,
+      "Barbary": 5
     }
   },
   {
@@ -181,6 +227,52 @@
       "Piety": 7,
       "Honor": 5,
       "Barbary": 3
+    }
+  },
+  {
+    "name": "Solemon",
+    "production": 4,
+    "food": 7,
+    "gold": 5,
+    "science": 6,
+    "culture": 6, 
+    "happiness": 6, 
+    "faith": 6,
+    "military": 6,
+    "aggressive": 4,
+    "declareWar": 5,
+    "commerce": 5,
+    "diplomacy": 6,
+    "loyal": 7,
+    "expansion": 6,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Piety": 7,
+      "Honor": 7,
+      "Barbary": 1
+    }
+  },
+  {
+    "name": "Sundiata",
+    "production": 5,
+    "food": 5,
+    "gold": 6,
+    "science": 5,
+    "culture": 6, 
+    "happiness": 4, 
+    "faith": 7,
+    "military": 6,
+    "aggressive": 5,
+    "declareWar": 5,
+    "commerce": 6,
+    "diplomacy": 8,
+    "loyal": 6,
+    "expansion": 6,
+    "denounceWillingness": 6,
+    "priorities": {
+      "Piety": 6,
+      "Honor": 7,
+      "Barbary": 2
     }
   },
   {
