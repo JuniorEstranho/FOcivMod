@@ -5,44 +5,46 @@
     "priorities": {
       "Neutral": 10,
       "Cultural": 10,
-      "Domination": 0
+      "Domination": 5
     },
     "uniques": [
       "[+1 Culture] [in all cities]"
     ]
     "policies": [
       {
-        "name": "Collectivism",
-        "uniques": ["[+1 Production] [in all cities]", "[+5]% Production when constructing [All] buildings [in all cities]"],
-        "row": 1,
-        "column": 1
-      },
-      {
         "name": "Oral Tradition",
-        "uniques": ["[+1 Food] [in all cities]"]
+        "uniques": ["Can build [All] improvements at a [+25]% rate"]
         "row": 1,
         "column": 3
       },
       {
+        "name": "Mutualism",
+        "uniques": ["[+1 Production] [in all cities]", "[+5]% Production when constructing [All] buildings [in all cities]"],
+        "requires": ["Oral Tradition"],
+        "row": 2,
+        "column": 1
+      },
+      {
         "name": "Paternalism",
-        "uniques": ["[+1 Happiness] [in all cities]"]
-        "row": 1,
-        "column": 5
+        "uniques": ["[10]% Food is carried over after population increases [in all cities]", "[-50]% weight to this choice for AI decisions"],
+        "requires": ["Oral Tradition"],
+        "row": 2,
+        "column": 3
       },
       {
         "name": "Fertility Rites",
-        "uniques": ["[+50]% Production when constructing [Settler] units [in capital]",
-          "Free [Settler] appears"]
-        "requires": ["Collectivism"],
+        "uniques": ["[+25]% Production when constructing [Settler] units [in capital]",
+          "Free [Settler] appears"],
+        "requires": ["Oral Tradition"],
         "row": 2,
-        "column": 2
+        "column": 5
       },
       {
-        "name": "Protectionism",
-        "uniques": ["[+33]% Strength for cities <when defending> <with a garrison>"]
-        "requires": ["Oral Tradition","Paternalism"],
-        "row": 2,
-        "column": 4
+        "name": "Coalization",
+        "uniques": ["[+1 Happiness] [in all cities connected to capital]"]
+        "requires": ["Mutualism", "Paternalism", "Fertility Rites"],
+        "row": 3,
+        "column": 3
       },
       {
         "name": "Piety Complete",
@@ -55,47 +57,47 @@
     "name": "Honor",
     "era": "Ancient era",
     "priorities": {
-      "Neutral": 5,
+      "Neutral": 10,
       "Cultural": 5,
       "Domination": 5
     },
     "uniques": [
-      "[+25]% Strength <vs [Barbarian] units>",
-      "Earn [100]% of killed [Barbarian] unit's [Strength] as [Culture]",
-      "Notified of new Barbarian encampments"
+      "[+3 Culture] [in capital]"
     ]
     "policies": [
       {
-        "name": "Warrior Code",
-        "uniques": ["[+10]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>"],
+        "name": "Solidarity",
+        "uniques": ["[+1 Food] [in all cities connected to capital]"],
         "row": 1,
         "column": 2
       },
       {
-        "name": "Justice Sense",
-        "uniques": ["[+1 Happiness, +2 Culture] [in all cities with a garrison]"]
+        "name": "Public Guard",
+        "uniques": ["[+25]% Strength <vs [Barbarian] units>",
+      "Earn [50]% of killed [Barbarian] unit's [Strength] as [Culture]",
+      "Notified of new Barbarian encampments"]
         "row": 1,
         "column": 4
       },
       {
-        "name": "Discipline",
-        "uniques": ["[+50]% XP gained from combat <for [Military] units>"]
-        "requires": ["Warrior Code"],
+        "name": "Justice",
+        "uniques": ["[+1 Happiness] per [10] population [in capital]"]
+        "requires": ["Solidarity"],
         "row": 2,
         "column": 1
       },
       {
-        "name": "Military Tradition",
-        "uniques": ["[Great General] is earned [50]% faster",
-          "Free [Great General] appears"]
-        "requires": ["Warrior Code","Justice Sense"],
+        "name": "Strong Charisma",
+        "uniques": ["Free [Great General] appears"]
+        "requires": ["Solidarity","Public Guard"],
         "row": 2,
         "column": 3
       },
       {
-        "name": "Professional Army",
-        "uniques": ["New [Military] units start with [10] XP [in all cities]"]
-        "requires": ["Justice Sense"],
+        "name": "Knighthood",
+        "uniques": ["[+10]% Production when constructing [Walls] buildings [in all cities]",
+          "[+10]% Production when constructing [Castle] buildings [in all cities]"]
+        "requires": ["Justice"],
         "row": 2,
         "column": 5
       },
@@ -111,45 +113,45 @@
     "era": "Ancient era",
     "priorities": {
       "Neutral": 5,
-      "Cultural": 0,
+      "Cultural": 5,
       "Domination": 10
     },
     "uniques": [
-      "[-25]% maintenance costs <for [Military] units>"
+      "[-10]% maintenance costs <for [Military] units>"
     ]
     "policies": [
       {
         "name": "Tribalism",
         "uniques": ["[+10]% Strength <when fighting in [Enemy Land] tiles>"],
         "row": 1,
-        "column": 1
+        "column": 2
       },
       {
         "name": "Spoils of War",
-        "uniques": ["Earn [25]% of the damage done to [City] units as [Gold]", "Earn [10]% of killed [Military] unit's [Strength] as [Gold]"]
+        "uniques": ["Earn [10]% of the damage done to [City] units as [Gold]", "Earn [5]% of killed [Military] unit's [Strength] as [Gold]"]
         "row": 1,
-        "column": 3
+        "column": 4
       },
       {
         "name": "War Clans",
-        "uniques": ["[+15]% Production when constructing [Melee] units [in all cities]"],
+        "uniques": ["[+10]% Production when constructing [Melee] units [in all cities]"],
         "requires": ["Tribalism"],
         "row": 2,
-        "column": 1
+        "column": 2
       },
       {
         "name": "Military Caste",
-        "uniques": ["[+1 Happiness, +1 Culture] from every [Barracks]"]
+        "uniques": ["[+10]% Production when constructing [Barracks] buildings [in all cities]"]
         "requires": ["Spoils of War"],
         "row": 2,
-        "column": 3
+        "column": 4
       },
       {
         "name": "God of War",
         "uniques": ["[+1 Happiness] [in all cities] <when at war>"]
         "requires": ["War Clans","Military Caste"],
         "row": 3,
-        "column": 2
+        "column": 3
       },
       {
         "name": "Barbary Complete",
