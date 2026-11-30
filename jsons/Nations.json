@@ -23,8 +23,7 @@
     "outerColor": [35, 187, 244],
     "innerColor": [15, 132, 54],
     "uniqueName": "River King",
-    "uniques": ["Race: Aquatic", "[{Military} {Land}] units gain the [Amphibious] promotion",
-      "Starts with [Fishing]", "Starts with [Mysticism]"],
+    "uniques": ["Race: Aquatic", "[{Military} {Land}] units gain the [Amphibious] promotion"],
     "cities": ["Atlantis","Blop Bubble","Crab Crevice","Coral Nautical","Kelp Forest","Grand Lake","Shallow Waters","Deep Sea","Squid Valley","Coral Forest"]
   },
   {
@@ -51,8 +50,7 @@
     "innerColor": [255, 255, 255],
     "uniqueName": "Landed Elite",
     "uniques": ["Race: Lagomorph",
-      "[+3 Food] [in all cities]",
-      "Starts with [Numbers]", "Starts with [Pottery]"],
+      "[+3 Food] [in all cities]"],
     "cities": ["City"]
   },
   {
@@ -81,39 +79,39 @@
     "innerColor": [44, 168, 34],
     "uniqueName": "Scientific Rebirth",
     "uniques": ["Race: Homunculus",
-      "[+2 Science] from every specialist [in all cities]",
-      "Starts with [Numbers]", "Starts with [Mining]"],
+      "[+2 Science] from every specialist [in all cities]"],
     "cities": ["Alpha Capital","Beta City","Delta Town","Sigma River","Omega Settle","Gamma State","Lambda Town","Omicron City","Pi Town"]
   },
   {
-    "name": "Maleh",
-    "leaderName": "Jeremiah I",
-    "adjective": ["Maleh"],
-    "startBias": ["Desert"],
+    "name": "Cush",
+    "leaderName": "Isodwa",
+    "adjective": ["Cushan"],
+    "startBias": ["Coast"],
     "preferredVictoryType": "Domination",
-    "personality": "Jeremiah I",
+    "personality": "Isodwa",
     
     "startIntroPart1": "",
     "startIntroPart2": "",
 
-    "declaringWar": "With this blade, I will cut through all the injustices - for my people, for the nation and for the world.",
-    "attacked": "May be not but this sound strangely good. The world will see the power of maleh people.",
-    "denounced": "Are you trying to tarnish our image?",
-    "defeated": "I'm not afraid, your soul will pay terrible for this in a other world...",
-    "introduction": "I'm Jeremiah, a Judge King. You respect the law? good - a true man has a justice sense like me. Welcome to Maleh Kingdom.",
+    "declaringWar": "Our council are restless, they want your blood!",
+    "attacked": "Haha - let's do it!",
+    "denounced": "Ahh...",
+    "defeated": "Finally, this is over.",
+    "introduction": "Wow, so happily moment...",
 
-    "neutralHello": "Greetings.",
-    "hateHello": "Hello, again.",
+    "neutralHello": "Hello.",
+    "hateHello": "It's you..",
 
-    "tradeRequest": "It's time to business - what you think about this?",
+    "tradeRequest": "My council said that you are a good negotiator.",
+    "declaringFriendship": "Eh, so... we can declare friendship?",
 
-    "outerColor": [33, 154, 247],
-    "innerColor": [255, 255, 255],
-    "uniqueName": "Sword of Law",
+    "outerColor": [235, 125, 200],
+    "innerColor": [183, 35, 18],
+    "uniqueName": "Cushan War Canoes",
     "uniques": ["Race: Homunculus",
-      "[+2 Gold, +1 Culture] from each Trade Route",
-      "Starts with [Numbers]", "Starts with [Mysticism]"],
-    "cities": ["Perses","Halo","Andro","Cazco","Serena","Ul"]
+      "[+1] Movement <for [Water] units>",
+      "[+100]% Strength <for [Embarked] units>"],
+    "cities": ["Dwa"]
   },
   {
     "name": "Primordial",
@@ -139,8 +137,7 @@
     "outerColor": [245, 245, 245],
     "innerColor": [235, 0, 0],
     "uniqueName": "Melee Combat Lord",
-    "uniques": ["Race: Homunculus", "[-50]% maintenance costs <for [Melee] units>", "[+50]% maintenance costs <for [Ranged] units>",
-      "Starts with [Trapping]", "Starts with [Pottery]"],
+    "uniques": ["Race: Homunculus", "No damage penalty for wounded units"],
     "cities": ["Ymir"]
   },
   {
@@ -168,9 +165,37 @@
     "innerColor": [255, 201, 46],
     "uniqueName": "Apostle of God",
     "uniques": ["Race: Homunculus",
-      "Receive [+200]% Gold from Barbarian encampments and pillaging Cities",
-      "Starts with [Pottery]", "Starts with [Mining]"],
+      "Receive [+200]% Gold from Barbarian encampments and pillaging Cities"],
     "cities": ["Ul'Messiah"]
+  },
+  {
+    "name": "Salaimale",
+    "leaderName": "Jeremiah I",
+    "adjective": ["Maleh"],
+    "startBias": ["Desert"],
+    "preferredVictoryType": "Domination",
+    "personality": "Jeremiah I",
+    
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "With this blade, I will cut through all the injustices - for my people, for the nation and for the world.",
+    "attacked": "May be not but this sound strangely good. The world will see the power of maleh people.",
+    "denounced": "Are you trying to tarnish our image?",
+    "defeated": "I'm not afraid, your soul will pay terrible for this in a other world...",
+    "introduction": "I'm Jeremiah, a Judge King. You respect the law? good - a true man has a justice sense like me. Welcome to Salaimale Kingdom.",
+
+    "neutralHello": "Greetings.",
+    "hateHello": "Hello, again.",
+
+    "tradeRequest": "It's time to business - what you think about this?",
+
+    "outerColor": [33, 154, 247],
+    "innerColor": [255, 255, 255],
+    "uniqueName": "Sword of Law",
+    "uniques": ["Race: Homunculus",
+      "[+2 Gold, +1 Culture] from each Trade Route"],
+    "cities": ["Perses","Halo","Andro","Cazco","Serena","Ul"]
   },
   {
     "name": "Spectator",
