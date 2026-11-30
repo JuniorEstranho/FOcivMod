@@ -165,7 +165,7 @@
     "strength": 9,
     "movement": 2,
     "cost": 96,
-    "hurryCostModifier": 10,
+    "hurryCostModifier": 20,
     "requiredTech": "Bronze Working",
     "requiredResource": "Copper",
     "attackSound": "metalhit"
@@ -176,6 +176,7 @@
     "movement": 2,
     "strength": 10,
     "cost": 100,
+    "hurryCostModifier": 20,
     "uniques": ["[+33]% Strength <vs [Mounted] units>"],
     "requiredTech": "Metal Casting"
   },
@@ -185,6 +186,7 @@
     "movement": 4,
     "strength": 12,
     "cost": 120,
+    "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>"],
     "requiredResource": "Goats",
     "requiredTech": "Chivalry"
