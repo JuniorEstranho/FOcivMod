@@ -5,7 +5,8 @@
 	  "food": 1,
 	  "turnsToBuild": 7,
 	  "techRequired": "Agriculture",
-	  "uniques": ["Can also be built on tiles adjacent to fresh water",
+	  "uniques": ["[+1 Food] from [Fresh water] tiles <after discovering [Civil Service]>",
+		  "Can also be built on tiles adjacent to fresh water",
 		  "Pillaging this improvement yields approximately [+18 Gold]"],
 	  "shortcutKey": "F"
 	},
@@ -15,7 +16,8 @@
 		"production": 1,
 		"turnsToBuild": 7,
 		"techRequired": "Construction",
-		"uniques": ["Pillaging this improvement yields approximately [+10 Gold]"],
+		"uniques": ["[+1 Production] <after discovering [Machinery]>",
+			"Pillaging this improvement yields approximately [+10 Gold]"],
 		"shortcutKey": "L"
 	},
 	{
@@ -32,8 +34,9 @@
 		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Hill","Tundra","Forest","Jungle","Flood plains"],
 		"gold": 1,
 		"turnsToBuild": 7,
-		"techRequired": "Currency",
-		"uniques": ["Pillaging this improvement yields approximately [+20 Gold]"],
+		"techRequired": "Mercantilism",
+		"uniques": ["[+1 Gold] <after discovering [Economics]>",
+			"Pillaging this improvement yields approximately [+20 Gold]"],
 		"shortcutKey": "T"
 	},
 
@@ -56,7 +59,7 @@
 		"name": "Plantation",
 		"turnsToBuild": 6,
 		"gold": 1,
-		"techRequired": "Pottery",
+		"techRequired": "The Wheel",
 		"uniques": ["Can only be built to improve a resource", "Pillaging this improvement yields approximately [+10 Gold]"],
 		"shortcutKey": "P"
 	},
@@ -116,7 +119,7 @@
 	{
 		"name": "Remove Jungle",
 		"turnsToBuild": 7,
-		"techRequired": "Bronze Working",
+		"techRequired": "Masonry",
 		"uniques": ["Can be built outside your borders", "Excluded from map editor"],
 		"shortcutKey": "X"
 	},
@@ -218,7 +221,7 @@
       "[+1 Food] for each adjacent [Rabbit Hole]",
 			"[+1 Food] for each adjacent [Mountain]",
       "Pillaging this improvement yields approximately [+18 Gold]"],
-		"techRequired": "Construction",
+		"techRequired": "Engineering",
 		"shortcutKey": "F"
 	}
 
