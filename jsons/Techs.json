@@ -55,7 +55,7 @@
     "techCost": 185,
     "techs": [
       {
-        "name": "Sailing",
+        "name": "Rowing",
         "row": 1,
         "prerequisites": ["Fishing"]
       },
@@ -89,10 +89,9 @@
     "techCost": 200,
     "techs": [
       {
-        "name": "Optics",
+        "name": "Sailing",
         "row": 2,
-        "prerequisites": ["Sailing", "Mathematics"],
-        "uniques": ["Enables embarkation for land units"]
+        "prerequisites": ["Rowing", "Mathematics"],
       },
       {
         "name": "The Wheel",
@@ -126,9 +125,10 @@
     "techCost": 200,
     "techs": [
       {
-        "name": "Compass",
+        "name": "Optics",
         "row": 2,
-        "prerequisites": ["Optics"],
+        "prerequisites": ["Sailing"],
+        "uniques": ["Enables embarkation for land units"]
       },
       {
         "name": "Horseback Riding",
@@ -141,7 +141,7 @@
         "prerequisites": ["Writing"]
       },
       {
-        "name": "Guilds",
+        "name": "Mercantilism",
         "row": 7,
         "prerequisites": ["Currency"]
       },
@@ -161,9 +161,9 @@
     "techCost": 225,
     "techs": [
       {
-        "name": "Astronomy",
+        "name": "Compass",
         "row": 1,
-        "prerequisites": ["Compass"]
+        "prerequisites": ["Optics"]
       },
       {
         "name": "Civil Service",
@@ -183,7 +183,7 @@
       {
         "name": "Banking",
         "row": 7,
-        "prerequisites": ["Guilds"]
+        "prerequisites": ["Mercantilism"]
       },
       {
         "name": "Bronze Working",
@@ -200,10 +200,9 @@
     "techCost": 225,
     "techs": [
       {
-        "name": "Navigation",
+        "name": "Physics",
         "row": 1,
-        "prerequisites": ["Astronomy"]
-        "uniques": ["[+1] Sight <for [Embarked] units>"]
+        "prerequisites": ["Compass"]
       },
       {
         "name": "Chivalry",
@@ -218,7 +217,7 @@
           "Enables Research agreements <Civilopedia link [Tutorials/Research Agreements]>"]
       },
       {
-        "name": "Metal Casting",
+        "name": "Iron Working",
         "row": 7,
         "prerequisites": ["Bronze Working"]
       }
@@ -229,14 +228,77 @@
     "era": "Medieval era",
     "buildingCost": 40,
     "wonderCost": 60,
-    "techCost": 225,
+    "techCost": 250,
+    "techs": [
+      {
+        "name": "Astronomy",
+        "row": 2,
+        "prerequisites": ["Physics"],
+      },
+      {
+        "name": "Guilds",
+        "row": 4,
+        "prerequisites": ["Chivalry", "Education"]
+      },
+      {
+        "name": "Acoustics",
+        "row": 6,
+        "prerequisites": ["Education"]
+      },
+      {
+        "name": "Metal Casting",
+        "row": 7,
+        "prerequisites": ["Iron Working"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 8,
+    "era": "Renaissance era",
+    "buildingCost": 50,
+    "wonderCost": 90,
+    "techCost": 250,
+    "techs": [
+      {
+        "name": "Navigation",
+        "row": 2,
+        "prerequisites": ["Astronomy"]
+      },
+      {
+        "name": "Economics",
+        "row": 4,
+        "prerequisites": ["Guilds"]
+      },
+      {
+        "name": "Architecture",
+        "row": 5,
+        "prerequisites": ["Acoustics", "Guilds"]
+      },
+      {
+        "name": "Machinery",
+        "row": 7,
+        "prerequisites": ["Acoustics", "Metal Casting"]
+      },
+      {
+        "name": "Steel",
+        "row": 8,
+        "prerequisites": ["Metal Casting"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 9,
+    "era": "Renaissance era",
+    "buildingCost": 50,
+    "wonderCost": 90,
+    "techCost": 275,
     "techs": [
       {
         "name": "Placeholder",
-        "row": 6,
-        "prerequisites": ["Navigation","Chivalry","Education","Metal Casting"],
-        "uniques": ["Can be continually researched"]
-      }
+        "row": 5,
+        "prerequisites": ["Navigation", "Economics", "Architecture", "Machinery", "Steel"],
+        "uniques": ["Can be continually researched"],
+      },
     ]
   }
 ]
