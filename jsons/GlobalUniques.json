@@ -8,11 +8,11 @@
     "Nullifies Growth [in all cities] <when below [-10] [Happiness]>",
     
     // Homunculus abilities
-    "No damage penalty for wounded units <for [Race: Homunculus] Civilizations> <hidden from users>", "Nullifies Growth [in all cities] <in cities without a [Nursery]> <for [Race: Homunculus] Civilizations> <hidden from users>",
+    "Nullifies Growth [in all cities] <in cities without a [Nursery]> <for [Race: Homunculus] Civilizations> <hidden from users>",
     
     // Lagomorph abilities
     
-    "[-50]% Unhappiness from [Population] [in all cities]", "[+100]% unhappiness from the number of cities", // India ability btw
+    "[-50]% Unhappiness from [Population] [in all cities] <for [Race: Lagomorph] Civilizations> <hidden from users>", "[+100]% unhappiness from the number of cities <for [Race: Lagomorph] Civilizations> <hidden from users>", // India ability btw
 
     // Aquatic abilities
 
@@ -20,11 +20,11 @@
 
     // Orc abilities
 
-    "No movement cost to pillage <for [Melee] units> <for [Race: Orc] Civilizations> <hidden from users>", "[-25]% XP required for promotions <for [Race: Orc] Civilizations> <hidden from users>",
+    "[-33]% XP required for promotions <for [Race: Orc] Civilizations> <hidden from users>",
 
     // Lizardmen abilities
 
-    "[+1 Food] from every [Desert] <for [Race: Lizardmen] Civilizations> <hidden from users>"
+    "[+10] HP when healing <for [Land] units> <for [Race: Lizardmen] Civilizations> <hidden from users>"
   ],
   "unitUniques": [
     "[-33]% Strength <when below [-10] [Happiness]>",
