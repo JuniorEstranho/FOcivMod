@@ -90,20 +90,21 @@
     "requiredTech": "Fishing"
   },
   {
-    "name": "Galley",
+    "name": "War Canoe",
     "unitType": "Melee Water",
     "strength": 6,
     "movement": 3,
     "cost": 70,
     "uniques": ["Cannot enter ocean tiles"],
     "upgradesTo": "Trireme",
-    "requiredTech": "Sailing",
+    "requiredTech": "Rowing",
+    "obsoleteTech": "Astronomy",
     "attackSound": "nonmetalhit"
   },
   {
     "name": "War Ranged Canoe",
     "uniqueTo": "Cush",
-    "replaces": "Galley",
+    "replaces": "War Canoe",
     "unitType": "Ranged Water",
     "strength": 5,
     "rangedStrength": 7,
@@ -111,8 +112,21 @@
     "cost": 70,
     "uniques": ["Cannot enter ocean tiles"],
     "upgradesTo": "Trireme",
-    "requiredTech": "Sailing",
+    "requiredTech": "Rowing",
+    "obsoleteTech": "Astronomy",
     "attackSound": "arrow"
+  },
+  { // Unique unit for Barbarians
+    "name": "Mermaid Raider",
+    "uniqueTo": "Barbarians",
+    "unitType": "Melee Water",
+    "strength": 5,
+    "movement": 2,
+    "cost": 35,
+    "uniques": ["Cannot enter ocean tiles"],
+    "upgradesTo": "War Canoe",
+    "obsoleteTech": "Astronomy",
+    "attackSound": "nonmetalhit"
   },
   {
     "name": "Archer",
@@ -188,7 +202,9 @@
     "movement": 4,
     "cost": 120,
     "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
-    "requiredTech": "Compass",
+    "upgradesTo": "Caravel",
+    "requiredTech": "Sailing",
+    "obsoleteTech": "Astronomy",
     "attackSound": "metalhit"
   },
   {
@@ -196,11 +212,14 @@
     "uniqueTo": "Atlantis",
     "replaces": "Trireme",
     "unitType": "Melee Water",
-    "strength": 8,
+    "strength": 9,
     "movement": 5,
     "cost": 120,
-    "uniques": ["Can only attack [Water] units", "Can only attack [City] units", "Can move after attacking"],
-    "requiredTech": "Compass",
+    "uniques": ["Can move after attacking"],
+    "promotions": ["Landing Party"],
+    "upgradesTo": "Caravel",
+    "requiredTech": "Sailing",
+    "obsoleteTech": "Astronomy",
     "attackSound": "metalhit"
   },
   {
@@ -225,6 +244,17 @@
     "requiredTech": "Metal Casting"
   },
   {
+    "name": "Catapult",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 9,
+    "rangedStrength": 12,
+    "cost": 150,
+    "hurryCostModifier": 10,
+    "uniques": ["[+100]% Strength <vs cities> <when attacking>", "No defensive terrain bonus"],
+    "requiredTech": "Physics"
+  },
+  {
     "name": "Knight",
     "unitType": "Mounted",
     "movement": 4,
@@ -234,6 +264,63 @@
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "requiredResource": "Goats",
     "requiredTech": "Chivalry"
+  },
+  {
+    "name": "Moor Knight",
+    "uniqueTo": "Salaimale",
+    "replaces": "Knight",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 14,
+    "cost": 120,
+    "hurryCostModifier": 30,
+    "uniques": ["Can move after attacking", "No defensive terrain bonus"],
+    "requiredResource": "Goats",
+    "requiredTech": "Chivalry"
+  },
+  {
+    "name": "Longswordsman",
+    "unitType": "Sword",
+    "movement": 2,
+    "strength": 14,
+    "cost": 130,
+    "hurryCostModifier": 20,
+    "requiredTech": "Iron Working",
+    "requiredResource": "Iron"
+  },
+  {
+    "name": "Rasante Immortal",
+    "uniqueTo": "Rasantes",
+    "replaces": "Longswordsman",
+    "unitType": "Sword",
+    "movement": 3,
+    "strength": 14,
+    "cost": 130,
+    "hurryCostModifier": 20,
+    "uniques": ["Ignores Zone of Control"],
+    "requiredTech": "Iron Working",
+    "requiredResource": "Iron"
+  },
+  {
+    "name": "Caravel",
+    "unitType": "Melee Water",
+    "movement": 3,
+    "strength": 15,
+    "cost": 125,
+    "hurryCostModifier": 25,
+    "uniques": ["[+1 Sight]", "Withdraws before melee combat <with [50]% chance>"],
+    "requiredTech": "Astronomy"
+  },
+  {
+    "name": "Crossbowman",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 10,
+    "ranged": 13,
+    "cost": 135,
+    "hurryCostModifier": 10,
+    "requiredTech": "Machinery",
+    "requiredResource": "Copper"
   },
   { // Great Person
     "name": "Great General",
