@@ -4,7 +4,7 @@
     "era": "Ancient era",
     "buildingCost": 30,
     "wonderCost": 60,
-    "techCost": 185,
+    "techCost": 175,
     "techs": [
       {
         "name": "Agriculture",
@@ -18,7 +18,7 @@
     "era": "Ancient era",
     "buildingCost": 30,
     "wonderCost": 60,
-    "techCost": 185,
+    "techCost": 175,
     "techs": [
       {
         "name": "Fishing",
@@ -52,7 +52,7 @@
     "era": "Ancient era",
     "buildingCost": 35,
     "wonderCost": 60,
-    "techCost": 185,
+    "techCost": 175,
     "techs": [
       {
         "name": "Rowing",
@@ -86,12 +86,12 @@
     "era": "Classical era",
     "buildingCost": 35,
     "wonderCost": 60,
-    "techCost": 200,
+    "techCost": 190,
     "techs": [
       {
         "name": "Sailing",
         "row": 2,
-        "prerequisites": ["Rowing", "Mathematics"],
+        "prerequisites": ["Rowing"],
       },
       {
         "name": "The Wheel",
@@ -122,7 +122,7 @@
     "era": "Classical era",
     "buildingCost": 40,
     "wonderCost": 60,
-    "techCost": 200,
+    "techCost": 190,
     "techs": [
       {
         "name": "Optics",
@@ -158,7 +158,7 @@
     "era": "Medieval era",
     "buildingCost": 40,
     "wonderCost": 60,
-    "techCost": 225,
+    "techCost": 210,
     "techs": [
       {
         "name": "Compass",
@@ -197,7 +197,7 @@
     "era": "Medieval era",
     "buildingCost": 40,
     "wonderCost": 60,
-    "techCost": 225,
+    "techCost": 210,
     "techs": [
       {
         "name": "Physics",
@@ -228,7 +228,7 @@
     "era": "Medieval era",
     "buildingCost": 40,
     "wonderCost": 60,
-    "techCost": 250,
+    "techCost": 210,
     "techs": [
       {
         "name": "Astronomy",
@@ -257,7 +257,7 @@
     "era": "Renaissance era",
     "buildingCost": 50,
     "wonderCost": 90,
-    "techCost": 250,
+    "techCost": 210,
     "techs": [
       {
         "name": "Navigation",
@@ -291,7 +291,7 @@
     "era": "Renaissance era",
     "buildingCost": 50,
     "wonderCost": 90,
-    "techCost": 275,
+    "techCost": 230,
     "techs": [
       {
         "name": "Placeholder",
