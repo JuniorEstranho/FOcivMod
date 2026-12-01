@@ -3,8 +3,8 @@
   "constants": {
     "cityStrengthBase": 5.0,
     "cityStrengthPerPop": 0.4,
-		"cityStrengthFromTechsMultiplier": 2.0,
-		"cityStrengthFromTechsExponent": 1.5,
+		"cityStrengthFromTechsMultiplier": 1.5,
+		"cityStrengthFromTechsExponent": 1.25,
 		"cityStrengthFromTechsFullMultiplier": 1.0,
 		"cityStrengthFromGarrison": 0.4
   }
