@@ -36,6 +36,7 @@
     "cost": 40,
     "upgradesTo": "Swordsman",
     "requiredTech": "Agriculture",
+    "uniques": ["May upgrade to [Spearman] through ruins-like effects"],
     "attackSound": "nonmetalhit"
   },
   {
@@ -48,30 +49,37 @@
     "cost": 20,
     "upgradesTo": "Swordsman",
     "requiredTech": "Agriculture",
+    "uniques": ["May upgrade to [Spearman] through ruins-like effects"],
     "attackSound": "nonmetalhit"
   },
   {
-    "name": "Archer",
-    "unitType": "Archery",
-    "strength": 4,
-    "rangedStrength": 6,
+    "name": "Spearman",
+    "unitType": "Sword",
+    "strength": 7,
     "movement": 2,
-    "cost": 45,
+    "cost": 56,
+    "hurryCostModifier": 15,
+    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
+    "upgradesTo": "Pikeman",
     "requiredTech": "Trapping",
-    "attackSound": "arrow"
+    "obsoleteTech": "Metal Casting",
+    "attackSound": "metalhit"
   },
   {
-    "name": "Skirmisher",
-    "uniqueTo": "Barbarians",
-    "replaces": "Archer",
-    "unitType": "Archery",
-    "strength": 3,
-    "rangedStrength": 6,
-    "range": 1,
+    "name": "Beetle Spearman",
+    "uniqueTo": "Primordial",
+    "replaces": "Spearman",
+    "unitType": "Sword",
+    "strength": 9,
     "movement": 2,
-    "cost": 45,
+    "cost": 56,
+    "hurryCostModifier": 15,
+    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
+    "promotions": ["Cover I"],
+    "upgradesTo": "Pikeman",
     "requiredTech": "Trapping",
-    "attackSound": "arrow"
+    "obsoleteTech": "Metal Casting",
+    "attackSound": "metalhit"
   },
   {
     "name": "Work Boats",
@@ -93,6 +101,43 @@
     "attackSound": "nonmetalhit"
   },
   {
+    "name": "War Ranged Canoe",
+    "uniqueTo": "Cush",
+    "replaces": "Galley",
+    "unitType": "Ranged Water",
+    "strength": 5,
+    "rangedStrength": 7,
+    "movement": 3,
+    "cost": 70,
+    "uniques": ["Cannot enter ocean tiles"],
+    "upgradesTo": "Trireme",
+    "requiredTech": "Sailing",
+    "attackSound": "arrow"
+  },
+  {
+    "name": "Archer",
+    "unitType": "Archery",
+    "strength": 4,
+    "rangedStrength": 6,
+    "movement": 2,
+    "cost": 40,
+    "requiredTech": "Mathematics",
+    "attackSound": "arrow"
+  },
+  {
+    "name": "Skirmisher",
+    "uniqueTo": "Barbarians",
+    "replaces": "Archer",
+    "unitType": "Archery",
+    "strength": 4,
+    "rangedStrength": 6,
+    "range": 1,
+    "movement": 2,
+    "cost": 36,
+    "requiredTech": "Mathematics",
+    "attackSound": "arrow"
+  },
+  {
     "name": "Chariot Archer",
     "unitType": "Archery",
     "strength": 4,
@@ -104,25 +149,12 @@
     "requiredTech": "Animal Husbandry"
   },
   {
-    "name": "Spearman",
-    "unitType": "Sword",
-    "strength": 7,
-    "movement": 2,
-    "cost": 56,
-    "hurryCostModifier": 10,
-    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
-    "upgradesTo": "Pikeman",
-    "requiredTech": "Masonry",
-    "obsoleteTech": "Metal Casting",
-    "attackSound": "metalhit"
-  },
-  {
     "name": "Goat Rider",
     "unitType": "Mounted",
     "strength": 9,
     "movement": 3,
     "cost": 100,
-    "uniques": ["Can move after attacking", "[-33]% Strength <vs cities> <when attacking>","No defensive terrain bonus","Never appears as a Barbarian unit"],
+    "uniques": ["Can move after attacking", "[-25]% Strength <vs cities> <when attacking>","No defensive terrain bonus","Never appears as a Barbarian unit"],
     "requiredResource": "Goats",
     "upgradesTo": "Knight",
     "requiredTech": "Horseback Riding",
@@ -160,6 +192,18 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Narwhal Cavalry",
+    "uniqueTo": "Atlantis",
+    "replaces": "Trireme",
+    "unitType": "Melee Water",
+    "strength": 8,
+    "movement": 5,
+    "cost": 120,
+    "uniques": ["Can only attack [Water] units", "Can only attack [City] units", "Can move after attacking"],
+    "requiredTech": "Compass",
+    "attackSound": "metalhit"
+  },
+  {
     "name": "Swordsman",
     "unitType": "Sword",
     "strength": 9,
@@ -187,7 +231,7 @@
     "strength": 12,
     "cost": 120,
     "hurryCostModifier": 30,
-    "uniques": ["Can move after attacking", "No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>"],
+    "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "requiredResource": "Goats",
     "requiredTech": "Chivalry"
   },
