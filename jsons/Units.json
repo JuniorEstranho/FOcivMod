@@ -95,7 +95,7 @@
     "strength": 6,
     "movement": 3,
     "cost": 70,
-    "uniques": ["Cannot enter ocean tiles"],
+    "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
     "upgradesTo": "Trireme",
     "requiredTech": "Rowing",
     "obsoleteTech": "Astronomy",
@@ -135,7 +135,9 @@
     "rangedStrength": 6,
     "movement": 2,
     "cost": 40,
+    "upgradesTo": "Longbowman",
     "requiredTech": "Mathematics",
+    "obsoleteTech": "Engineering",
     "attackSound": "arrow"
   },
   {
@@ -148,7 +150,9 @@
     "range": 1,
     "movement": 2,
     "cost": 36,
+    "upgradesTo": "Longbowman",
     "requiredTech": "Mathematics",
+    "obsoleteTech": "Engineering",
     "attackSound": "arrow"
   },
   {
@@ -182,7 +186,7 @@
     "movement": 2,
     "cost": 90,
     "hurryCostModifier": 10,
-    "uniques": ["[+50]% Strength <vs cities> <when attacking>", "Can only attack [City] units","No defensive terrain bonus","Never appears as a Barbarian unit"],
+    "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Can only attack [City] units","No defensive terrain bonus","Never appears as a Barbarian unit"],
     "requiredTech": "The Wheel",
     "attackSound": "metalhit"
   },
@@ -241,18 +245,20 @@
     "cost": 100,
     "hurryCostModifier": 20,
     "uniques": ["[+33]% Strength <vs [Mounted] units>"],
-    "requiredTech": "Metal Casting"
+    "requiredTech": "Iron Working"
+    "attackSound": "metalhit"
   },
   {
     "name": "Catapult",
     "unitType": "Siege",
     "movement": 2,
-    "strength": 9,
+    "strength": 10,
     "rangedStrength": 12,
     "cost": 150,
     "hurryCostModifier": 10,
-    "uniques": ["[+100]% Strength <vs cities> <when attacking>", "No defensive terrain bonus"],
-    "requiredTech": "Physics"
+    "uniques": ["[+200]% Strength <vs cities> <when attacking>", "No defensive terrain bonus"],
+    "requiredTech": "Physics",
+    "attackSound": "throw"
   },
   {
     "name": "Knight",
@@ -263,7 +269,8 @@
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "requiredResource": "Goats",
-    "requiredTech": "Chivalry"
+    "requiredTech": "Chivalry",
+    "attackSound": "horse"
   },
   {
     "name": "Moor Knight",
@@ -276,7 +283,8 @@
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus"],
     "requiredResource": "Goats",
-    "requiredTech": "Chivalry"
+    "requiredTech": "Chivalry",
+    "attackSound": "horse"
   },
   {
     "name": "Longswordsman",
@@ -285,8 +293,9 @@
     "strength": 14,
     "cost": 130,
     "hurryCostModifier": 20,
-    "requiredTech": "Iron Working",
-    "requiredResource": "Iron"
+    "requiredTech": "Steel",
+    "requiredResource": "Iron",
+    "attackSound": "metalhit"
   },
   {
     "name": "Rasante Immortal",
@@ -298,8 +307,9 @@
     "cost": 130,
     "hurryCostModifier": 20,
     "uniques": ["Ignores Zone of Control"],
-    "requiredTech": "Iron Working",
+    "requiredTech": "Steel",
     "requiredResource": "Iron"
+    "attackSound": "metalhit"
   },
   {
     "name": "Caravel",
@@ -310,6 +320,7 @@
     "hurryCostModifier": 25,
     "uniques": ["[+1] Sight", "Withdraws before melee combat <with [50]% chance>"],
     "requiredTech": "Astronomy"
+    "attackSound": "cannon"
   },
   {
     "name": "Crossbowman",
@@ -321,6 +332,7 @@
     "hurryCostModifier": 10,
     "requiredTech": "Machinery",
     "requiredResource": "Copper"
+    "attackSound": "crossbow"
   },
   { // Great Person
     "name": "Great General",
