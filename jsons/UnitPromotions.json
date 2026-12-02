@@ -75,7 +75,7 @@
     "uniques": ["[+33]% Strength <vs [Ranged] units> <when defending>", "[-25]% weight to this choice for AI decisions"],
     "unitTypes": ["Sword","Gunpowder","Siege"],
     "row": 0,
-    "column": 4
+    "column": 3
   },
   {
     "name": "Cover II",
@@ -83,7 +83,7 @@
     "uniques": ["[+33]% Strength <vs [Ranged] units> <when defending>"],
     "unitTypes": ["Sword","Gunpowder","Siege"],
     "row": 1,
-    "column": 4
+    "column": 3
   },
   { // Water Melee
     "name": "Buccaneering I",
