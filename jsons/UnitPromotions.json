@@ -2,7 +2,7 @@
   {
     // Melee
     "name": "Strength I",
-    "uniques": ["[+10]% Strength"],
+    "uniques": ["[+10]% Strength <when fighting in [Open terrain] tiles>"],
     "unitTypes": ["Scout","Sword","Gunpowder","Mounted","Armored"],
     "row": 0,
     "column": 0
@@ -10,7 +10,7 @@
   {
     "name": "Strength II",
     "prerequisites": ["Strength I"],
-    "uniques": ["[+10]% Strength"],
+    "uniques": ["[+10]% Strength <when fighting in [Open terrain] tiles>"],
     "unitTypes": ["Scout","Sword","Gunpowder","Mounted","Armored"],
     "row": 1,
     "column": 0
@@ -22,6 +22,14 @@
     "unitTypes": ["Scout","Sword","Gunpowder","Mounted","Armored"],
     "row": 2,
     "column": 0
+  },
+  {
+    "name": "Drill",
+    "prerequisites": ["Strength I"],
+    "uniques": ["[+15]% Strength <when fighting in [Rough terrain] tiles>"],
+    "unitTypes": ["Scout","Sword","Gunpowder","Mounted","Armored"],
+    "row": 1,
+    "column": 1
   },
   {
     "name": "Amphibious",
@@ -37,7 +45,7 @@
     "uniques": ["All adjacent units heal [+5] HP when healing", "[-50]% weight to this choice for AI decisions"],
     "unitTypes": ["Sword","Gunpowder"],
     "row": 1,
-    "column": 2
+    "column": 3
   },
   {
     "name": "Medic II",
@@ -45,14 +53,14 @@
     "uniques": ["[+5] HP when healing"],
     "unitTypes": ["Sword","Gunpowder"],
     "row": 2,
-    "column": 2
+    "column": 3
   },
   {
     "name": "Phalanx I",
     "uniques": ["[+15]% to Flank Attack bonuses", "[-50]% weight to this choice for AI decisions"],
     "unitTypes": ["Sword","Gunpowder","Mounted","Armored"],
     "row": 0,
-    "column": 1
+    "column": 2
   },
   {
     "name": "Phalanx II",
@@ -60,14 +68,14 @@
     "uniques": ["[+15]% to Flank Attack bonuses"],
     "unitTypes": ["Sword","Gunpowder","Mounted","Armored"],
     "row": 1,
-    "column": 1
+    "column": 2
   },
   {
     "name": "Cover I",
     "uniques": ["[+33]% Strength <vs [Ranged] units> <when defending>", "[-25]% weight to this choice for AI decisions"],
     "unitTypes": ["Sword","Gunpowder","Siege"],
     "row": 0,
-    "column": 3
+    "column": 4
   },
   {
     "name": "Cover II",
@@ -75,11 +83,11 @@
     "uniques": ["[+33]% Strength <vs [Ranged] units> <when defending>"],
     "unitTypes": ["Sword","Gunpowder","Siege"],
     "row": 1,
-    "column": 3
+    "column": 4
   },
   { // Water Melee
     "name": "Buccaneering I",
-    "uniques": ["[+15]% Strength <vs cities> <when attacking>"],
+    "uniques": ["[+20]% Strength <vs cities> <when attacking>"],
     "unitTypes": ["Melee Water"],
     "row": 0,
     "column": 5
@@ -87,7 +95,7 @@
   {
     "name": "Buccaneering II",
     "prerequisites": ["Buccaneering I"],
-    "uniques": ["[+15]% Strength <vs cities> <when attacking>"],
+    "uniques": ["[+20]% Strength <vs cities> <when attacking>"],
     "unitTypes": ["Melee Water"],
     "row": 1,
     "column": 5
@@ -140,7 +148,7 @@
   { // Ranged
     "name": "Accuracy I",
     "uniques": ["[+10]% Strength <when attacking>"],
-    "unitTypes": ["Archery","Ranged Gunpowder","Siege"],
+    "unitTypes": ["Archery","Ranged Gunpowder","Siege","Ranged Water"],
     "row": 0,
     "column": 9
   },
@@ -148,7 +156,7 @@
     "name": "Accuracy II",
     "prerequisites": ["Accuracy I"],
     "uniques": ["[+10]% Strength <when attacking>"],
-    "unitTypes": ["Archery","Ranged Gunpowder","Siege"],
+    "unitTypes": ["Archery","Ranged Gunpowder","Siege","Ranged Water"],
     "row": 1,
     "column": 9
   },
