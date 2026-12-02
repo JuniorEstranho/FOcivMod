@@ -20,7 +20,7 @@
 	{
 		"name": "Nursery",
 		"food": 1,
-		"cost": 26,
+		"cost": 30,
 		"hurryCostModifier": 10,
 		"maintenance": 1,
 		"uniques": ["Comment [Population starts grown]", "Only available <for [Race: Homunculus] Civilizations>", "[+1] population [in this city]", "Destroyed when the city is captured"]
@@ -29,11 +29,10 @@
 		"name": "Breeders",
 		"uniqueTo": "Cataclysm",
 		"replaces": "Nursery",
-		"happiness": 2,
-		"food": 2,
+		"happiness": 1,
 		"cost": 30,
 		"hurryCostModifier": 10,
-		"maintenance": 1,
+		"maintenance": 0,
 		"uniques": ["Comment [Population starts grown]", "Only available <for [Race: Homunculus] Civilizations>", "[+1] population [in this city]", "Destroyed when the city is captured"]
 	},
 	{
@@ -48,7 +47,6 @@
 	{
 		"name": "Granary",
 		"food": 2,
-		"cost": 75,
 		"hurryCostModifier": 25,
 		"uniques": ["[+1 Food] from [Wheat] tiles [in this city]",
 			"[+1 Food] from [Bananas] tiles [in this city]"],
@@ -85,7 +83,7 @@
 		"name": "Circus",
 		"happiness": 2,
 		"maintenance": 1,
-		"hurryCostModifier": 25,
+		"hurryCostModifier": 0,
 		"requiredTech": "Animal Husbandry",
 	},
 	{
@@ -98,7 +96,7 @@
 	{
 		"name": "Tannery",
 		"gold": 1,
-		"hurryCostModifier": 25,
+		"hurryCostModifier": 0,
 		"uniques": ["[+1 Food] from [Deer] tiles [in this city]","[+1 Gold] from [Furs] tiles [in this city]"],
 		"requiredNearbyImprovedResources": ["Deer","Furs"],
 		"requiredTech": "Mercantilism",
@@ -106,7 +104,6 @@
 	{
 		"name": "Barracks",
 		"maintenance": 1,
-		"cost": 75,
 		"hurryCostModifier": 25,
 		"uniques": ["New [Military] units start with [15] XP [in this city]", "Destroyed when the city is captured"],
 		"requiredTech": "Masonry"
@@ -132,8 +129,7 @@
 	{
 		"name": "Mint",
 		"gold": 1,
-		"cost": 100,
-		"hurryCostModifier": 0,
+		"hurryCostModifier": 25,
 		"uniques": ["[+1 Gold] from [Iron] tiles [in this city]","[+1 Gold] from [Gold] tiles [in this city]","[+1 Gold] from [Silver] tiles [in this city]"],
 		"requiredNearbyImprovedResources": ["Iron","Gold","Silver"],
 		"requiredTech": "Currency"
@@ -141,7 +137,6 @@
 	{
 		"name": "Library",
 		"maintenance": 1,
-		"cost": 100,
 		"hurryCostModifier": 25,
 		"uniques": ["[+1 Science] per [2] population [in this city]"],
 		"requiredTech": "Writing"
@@ -198,9 +193,16 @@
 		"requiredTech": "Philosophy"
 	},
 	{
+		"name": "Aqueduct",
+		"maintenance": 1,
+		"hurryCostModifier": 25,
+		"uniques": ["[40]% Food is carried over after population increases [in this city]"],
+		"requiredTech": "Engineering"
+	},
+	{
 		"name": "Monastery",
 		"culture": 2,
-		"hurryCostModifier": 30,
+		"hurryCostModifier": 25,
 		"uniques": ["[+1 Culture, +1 Gold] from [Wine] tiles [in this city]","[+1 Culture, +1 Gold] from [Incense] tiles [in this city]", "Destroyed when the city is captured"],
 		"requiredNearbyImprovedResources": ["Wine","Incense"],
 		"requiredTech": "Theology"
@@ -209,7 +211,7 @@
 		"name": "Walls",
 		"cityStrength": 3,
 		"cityHealth": 25,
-		"hurryCostModifier": 25,
+		"hurryCostModifier": 0,
 		"uniques": ["Destroyed when the city is captured"],
 		"requiredTech": "Construction"
 	},
@@ -297,7 +299,6 @@
 		"production": 2,
 		"percentStatBonus": {"production": 10},
 		"maintenance": 1,
-		"cost": 125,
 		"hurryCostModifier": 25,
 		"requiredTech": "Iron Working"
 	},
