@@ -295,7 +295,7 @@
 	{
 		"name": "Workshop",
 		"production": 2,
-		"percentStatBonus": ["production": 10],
+		"percentStatBonus": {"production": 10},
 		"maintenance": 1,
 		"cost": 125,
 		"hurryCostModifier": 25,
