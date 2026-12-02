@@ -36,8 +36,8 @@
     "prerequisites": ["Strength I","Phalanx I"],
     "uniques": ["Eliminates combat penalty for attacking across a coast", "Eliminates combat penalty for attacking over river"],
     "unitTypes": ["Sword","Gunpowder"],
-    "row": 1,
-    "column": 4
+    "row": 2,
+    "column": 1
   },
   {
     "name": "Medic I",
