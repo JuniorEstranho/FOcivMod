@@ -2,9 +2,9 @@
   {
     "columnNumber": 0,
     "era": "Ancient era",
-    "buildingCost": 30,
-    "wonderCost": 60,
-    "techCost": 175,
+    "buildingCost": 50,
+    "wonderCost": 175,
+    "techCost": 30,
     "techs": [
       {
         "name": "Agriculture",
@@ -16,9 +16,9 @@
   {
     "columnNumber": 1,
     "era": "Ancient era",
-    "buildingCost": 30,
-    "wonderCost": 60,
-    "techCost": 175,
+    "buildingCost": 60,
+    "wonderCost": 175,
+    "techCost": 35,
     "techs": [
       {
         "name": "Fishing",
@@ -50,9 +50,9 @@
   {
     "columnNumber": 2,
     "era": "Ancient era",
-    "buildingCost": 35,
-    "wonderCost": 60,
-    "techCost": 175,
+    "buildingCost": 60,
+    "wonderCost": 175,
+    "techCost": 35,
     "techs": [
       {
         "name": "Rowing",
@@ -84,9 +84,9 @@
   {
     "columnNumber": 3,
     "era": "Classical era",
-    "buildingCost": 35,
-    "wonderCost": 60,
-    "techCost": 190,
+    "buildingCost": 65,
+    "wonderCost": 180,
+    "techCost": 40,
     "techs": [
       {
         "name": "Sailing",
@@ -120,9 +120,9 @@
   {
     "columnNumber": 4,
     "era": "Classical era",
-    "buildingCost": 40,
-    "wonderCost": 60,
-    "techCost": 190,
+    "buildingCost": 65,
+    "wonderCost": 180,
+    "techCost": 60,
     "techs": [
       {
         "name": "Optics",
@@ -156,9 +156,9 @@
   {
     "columnNumber": 5,
     "era": "Medieval era",
-    "buildingCost": 40,
-    "wonderCost": 60,
-    "techCost": 210,
+    "buildingCost": 70,
+    "wonderCost": 185,
+    "techCost": 80,
     "techs": [
       {
         "name": "Compass",
@@ -195,9 +195,9 @@
   {
     "columnNumber": 6,
     "era": "Medieval era",
-    "buildingCost": 40,
-    "wonderCost": 60,
-    "techCost": 210,
+    "buildingCost": 70,
+    "wonderCost": 185,
+    "techCost": 80,
     "techs": [
       {
         "name": "Physics",
@@ -226,9 +226,9 @@
   {
     "columnNumber": 7,
     "era": "Medieval era",
-    "buildingCost": 40,
-    "wonderCost": 60,
-    "techCost": 210,
+    "buildingCost": 70,
+    "wonderCost": 185,
+    "techCost": 80,
     "techs": [
       {
         "name": "Astronomy",
@@ -255,9 +255,9 @@
   {
     "columnNumber": 8,
     "era": "Renaissance era",
-    "buildingCost": 50,
-    "wonderCost": 90,
-    "techCost": 210,
+    "buildingCost": 75,
+    "wonderCost": 190,
+    "techCost": 90,
     "techs": [
       {
         "name": "Navigation",
@@ -289,9 +289,9 @@
   {
     "columnNumber": 9,
     "era": "Renaissance era",
-    "buildingCost": 50,
-    "wonderCost": 90,
-    "techCost": 230,
+    "buildingCost": 75,
+    "wonderCost": 190,
+    "techCost": 90,
     "techs": [
       {
         "name": "Placeholder",
