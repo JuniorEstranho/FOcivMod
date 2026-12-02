@@ -308,7 +308,7 @@
     "strength": 15,
     "cost": 125,
     "hurryCostModifier": 25,
-    "uniques": ["[+1 Sight]", "Withdraws before melee combat <with [50]% chance>"],
+    "uniques": ["[+1] Sight", "Withdraws before melee combat <with [50]% chance>"],
     "requiredTech": "Astronomy"
   },
   {
