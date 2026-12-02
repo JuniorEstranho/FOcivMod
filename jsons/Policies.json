@@ -88,7 +88,7 @@
       },
       {
         "name": "Strong Charisma",
-        "uniques": ["Free [Great General] appears"]
+        "uniques": ["[Great General] is earned [50]% faster"]
         "requires": ["Solidarity","Public Guard"],
         "row": 2,
         "column": 3
@@ -97,7 +97,7 @@
         "name": "Knighthood",
         "uniques": ["[+10]% Production when constructing [Walls] buildings [in all cities]",
           "[+10]% Production when constructing [Castle] buildings [in all cities]"]
-        "requires": ["Justice"],
+        "requires": ["Public Guard"],
         "row": 2,
         "column": 5
       },
@@ -157,6 +157,60 @@
         "name": "Barbary Complete",
         "uniques": ["Cities are razed [2] times as fast",
           "Get the leader title of [[leaderName] the Barbarian]"]
+      }
+    ]
+  },
+  {
+    "name": "Feudalism",
+    "era": "Medieval era",
+    "priorities": {
+      "Neutral": 10,
+      "Cultural": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "[-25]% City-State Influence degradation"
+    ]
+    "policies": [
+      {
+        "name": "Feudal Lords",
+        "uniques": ["[+1 Production] [in all cities with a garrison]"],
+        "row": 1,
+        "column": 2
+      },
+      {
+        "name": "Feuds",
+        "uniques": ["[+1 Gold] from every [Farm] <in tiles adjacent to [Farm] tiles>"],
+        "requires": ["Feudal Lords"],
+        "row": 2,
+        "column": 2
+      },
+      {
+        "name": "Feudal Army",
+        "uniques": ["Units in cities cost no Maintenance costs", "[-50]% weight to this choice for AI decisions"],
+        "requires": ["Feudal Lords"],
+        "row": 2,
+        "column": 4
+      },
+      {
+        "name": "Castle Servants",
+        "uniques": ["[+1 Happiness] from every [Walls]",
+          "[+1 Happiness] from every [Castle]"],
+        "requires": ["Feuds"],
+        "row": 3,
+        "column": 2
+      },
+      {
+        "name": "Order of Knights",
+        "uniques": ["[Mounted] units start with [15] XP [in all cities]"],
+        "requires": ["Feudal Army"],
+        "row": 3,
+        "column": 4
+      },
+      {
+        "name": "Feudalism Complete",
+        "uniques": ["[+1 Gold] from every [Trading post]",
+          "Get the leader title of [Lord [leaderName]]"]
       }
     ]
   }
