@@ -59,7 +59,7 @@
     "movement": 2,
     "cost": 56,
     "hurryCostModifier": 15,
-    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
+    "uniques": ["[+50]% Strength <vs [Mounted] units>", "Never appears as a Barbarian unit"],
     "upgradesTo": "Pikeman",
     "requiredTech": "Trapping",
     "obsoleteTech": "Metal Casting",
@@ -74,7 +74,7 @@
     "movement": 2,
     "cost": 56,
     "hurryCostModifier": 15,
-    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
+    "uniques": ["[+50]% Strength <vs [Mounted] units>"],
     "promotions": ["Cover I"],
     "upgradesTo": "Pikeman",
     "requiredTech": "Trapping",
@@ -90,10 +90,10 @@
     "requiredTech": "Fishing"
   },
   {
-    "name": "War Canoe",
+    "name": "Galley",
     "unitType": "Melee Water",
     "strength": 6,
-    "movement": 3,
+    "movement": 4,
     "cost": 70,
     "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
     "upgradesTo": "Trireme",
@@ -102,16 +102,16 @@
     "attackSound": "nonmetalhit"
   },
   {
-    "name": "War Ranged Canoe",
+    "name": "Galleass",
+    "replaces": "Galley",
     "uniqueTo": "Cush",
-    "replaces": "War Canoe",
     "unitType": "Ranged Water",
-    "strength": 5,
-    "rangedStrength": 7,
+    "strength": 7,
+    "rangedStrength": 8,
     "movement": 3,
-    "cost": 70,
-    "uniques": ["Cannot enter ocean tiles"],
-    "upgradesTo": "Trireme",
+    "cost": 90,
+    "uniques": ["[-1] Movement <in [Ocean] tiles>", "Never appears as a Barbarian unit"],
+    "upgradesTo": "Caravel",
     "requiredTech": "Rowing",
     "obsoleteTech": "Astronomy",
     "attackSound": "arrow"
@@ -124,7 +124,7 @@
     "movement": 2,
     "cost": 35,
     "uniques": ["Cannot enter ocean tiles"],
-    "upgradesTo": "War Canoe",
+    "upgradesTo": "Galley",
     "obsoleteTech": "Astronomy",
     "attackSound": "nonmetalhit"
   },
@@ -164,7 +164,8 @@
     "cost": 70,
     "uniques": ["Rough terrain penalty","No defensive terrain bonus", "Never appears as a Barbarian unit"],
     "requiredResource": "Goats",
-    "requiredTech": "Animal Husbandry"
+    "requiredTech": "Animal Husbandry",
+    "attackSound": "arrow"
   },
   {
     "name": "Goat Rider",
@@ -182,7 +183,7 @@
   {
     "name": "Battering Ram",
     "unitType": "Siege",
-    "strength": 6,
+    "strength": 7,
     "movement": 2,
     "cost": 90,
     "hurryCostModifier": 10,
@@ -197,7 +198,8 @@
     "strength": 6,
     "rangedStrength": 9,
     "cost": 90,
-    "requiredTech": "Engineering"
+    "requiredTech": "Engineering",
+    "attackSound": "arrow"
   },
   {
     "name": "Trireme",
@@ -244,7 +246,7 @@
     "strength": 10,
     "cost": 100,
     "hurryCostModifier": 20,
-    "uniques": ["[+33]% Strength <vs [Mounted] units>"],
+    "uniques": ["[+50]% Strength <vs [Mounted] units>"],
     "requiredTech": "Iron Working"
     "attackSound": "metalhit"
   },
@@ -268,6 +270,35 @@
     "cost": 120,
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
+    "requiredResource": "Goats",
+    "requiredTech": "Chivalry",
+    "attackSound": "horse"
+  },
+  {
+    "name": "White Turban Cavalry",
+    "replaces": "Knight",
+    "uniqueTo": "Ouroborus",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 12,
+    "cost": 120,
+    "hurryCostModifier": 30,
+    "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
+    "promotion": ["Phalanx I"],
+    "requiredResource": "Goats",
+    "requiredTech": "Chivalry",
+    "attackSound": "horse"
+  },
+  {
+    "name": "Lagnollph Lancer",
+    "replaces": "Knight",
+    "uniqueTo": "Rasantes",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 12,
+    "cost": 100,
+    "hurryCostModifier": 30,
+    "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>", "[+50]% Strength <vs [Mounted] units>"],
     "requiredResource": "Goats",
     "requiredTech": "Chivalry",
     "attackSound": "horse"
@@ -314,11 +345,11 @@
   {
     "name": "Caravel",
     "unitType": "Melee Water",
-    "movement": 3,
+    "movement": 4,
     "strength": 15,
     "cost": 125,
     "hurryCostModifier": 25,
-    "uniques": ["[+1] Sight", "Withdraws before melee combat <with [50]% chance>"],
+    "uniques": ["[+1] Sight", "Withdraws before melee combat <with [40]% chance>"],
     "requiredTech": "Astronomy"
     "attackSound": "cannon"
   },
