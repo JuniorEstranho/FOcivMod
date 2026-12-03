@@ -1,5 +1,33 @@
 [
   {
+    "name": "Andalus",
+    "leaderName": "Osman",
+    "adjective": ["Oni"],
+    "startBias": ["Avoid [Forest]", "Avoid [Jungle]"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Osman",
+    
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "The balance of power has been corrupted, and I will set it right.",
+    "attacked": "Yes, do it, shows your real face to the world.",
+    "defeated": "You can arrest, torture and kill me, but we never will recognize your mandate.",
+    "introduction": "Welcome to Andaluzia, I am Osman Salazar I. Sit here, my servants will prepare a feast to you.",
+
+    "neutralHello": "Greetings.",
+    "hateHello": "It's you.",
+    
+    "tradeRequest": "We need you.",
+
+    "outerColor": [16, 16, 16],
+    "innerColor": [232, 232, 232],
+    "uniqueName": "East Central Route",
+    "uniques": ["Race: Lizardmen",
+      "[+3 Gold] from each Trade Route"],
+    "cities": ["Andaluzia","Salaznople","Istanbul","Glanada","Salt Port","Ravignar","Salt Stones","Kechmarrah","New Sarai","Icarus Tomb","Mother Hilda","Olizipo"]
+  },
+  {
     "name": "Atlantis",
     "leaderName": "Asopo",
     "adjective": ["Fishes"],
@@ -50,7 +78,8 @@
     "innerColor": [255, 255, 255],
     "uniqueName": "Freed Cities",
     "uniques": ["Race: Lagomorph",
-      "[-25]% City-State Influence degradation"],
+      "[-25]% City-State Influence degradation",
+      "[-50]% Gold cost of acquiring tiles [in all cities]"],
     "cities": ["Castehilland","Apple Village","Cheese Hill","Pumpkim Village","Blueberry Town","Squash Hill"]
   },
   {
@@ -80,7 +109,7 @@
     "uniqueName": "Scientific Rebirth",
     "uniques": ["Race: Homunculus",
       "[+2 Science] from every specialist [in all cities]"],
-    "cities": ["Alpha Capital","Beta City","Delta Town","Sigma State","Omega Settle","Gamma State","Lambda Town","Omicron City","Pi Town"]
+    "cities": ["Earth Capital","Mars","Mercury","Venus","Jupiter","Pluto","Saturn","Sun Village","Uranus","Moon Village"]
   },
   {
     "name": "Cush",
@@ -114,8 +143,37 @@
     "cities": ["Dwash","Mairoh","Sekhoi","Adalih","Walaw","Achish","Adish","Kanish","Hu hong","Meliokh"]
   },
   {
+    "name": "Ouroborus",
+    "leaderName": "Bharma",
+    "adjective": ["Lizardmen"],
+    "startBias": ["Desert"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Bharma",
+    
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "Our revolution never ended, your opression needs be obliterated!",
+    "attacked": "You never will conquer us!",
+    "denounced": "Really? Well.",
+    "defeated": "Even after all I'll continually pray for you soul.",
+    "introduction": "Gretings, sovereignty leader. I come from the far richness soils of lizardmens land. My name is Bharma, your friend.",
+
+    "neutralHello": "Welcome.",
+    "hateHello": "Oh, it's you!",
+    
+    "tradeRequest": "We needs to be more near with you.",
+
+    "outerColor": [249, 208, 59],
+    "innerColor": [217, 39, 19],
+    "uniqueName": "Treasures of the Soil",
+    "uniques": ["Race: Lizardmen",
+      "[+1 Gold] from every [Mine] <in tiles adjacent to [Mine] tiles>"],
+    "cities": ["Bharat","Gaosh","Sarai","Akre","Ozmoz","Elok","San Salazar","Sllah","Sinaih","Tchaka","Majakra","Delius"]
+  },
+  {
     "name": "Primordial",
-    "leaderName": "Icarus I",
+    "leaderName": "Icarus",
     "adjective": ["Primordial"],
     "startBias": ["Jungle"],
     "preferredVictoryType": "Domination",
@@ -124,10 +182,10 @@
     "startIntroPart1": "",
     "startIntroPart2": "",
 
-    "declaringWar": "It's your end. It's time to get out my way!",
+    "declaringWar": "Let's solves all theses problems with a fight duel!",
     "attacked": "Ha ha ha ha!",
-    "defeated": "I congratulate you for your victory.",
-    "introduction": "On guard men! We will check you things... It's ok! What's your name?",
+    "defeated": "Wow, What a fight. I loves every time of this, if I just have one more second...",
+    "introduction": "On guard men! We will check you things... It's ok! I am Great Icarus, emperor of Primordials. We love the war but were open for diplomatic agreements.",
 
     "neutralHello": "Hail.",
     "hateHello": "Ahh... you...",
@@ -136,7 +194,7 @@
 
     "outerColor": [245, 245, 245],
     "innerColor": [235, 0, 0],
-    "uniqueName": "Melee Combat Lord",
+    "uniqueName": "Lord of War",
     "uniques": ["Race: Homunculus", "No damage penalty for wounded units"],
     "cities": ["Ymir","Epona's Plains","Demeter","Pantera's Coast","Mara","Prime's Jungle","Jora","Peleseti's Beach"]
   },
@@ -166,7 +224,7 @@
     "uniqueName": "Apostle of God",
     "uniques": ["Race: Homunculus",
       "Receive [+200]% Gold from Barbarian encampments and pillaging Cities"],
-    "cities": ["Messiah","Adonai","Y'eshua","Maccabee","Ashurah","S'hiva","Gautama"]
+    "cities": ["Messiah","Adonai","Saint Mary","Y'eshua","Maccabee","Ashurah","S'hiva","Gautama","Z'oroastro","Khrishna"]
   },
   {
     "name": "Salaimale",
@@ -192,10 +250,38 @@
 
     "outerColor": [33, 154, 247],
     "innerColor": [255, 255, 255],
-    "uniqueName": "Sword of Law",
+    "uniqueName": "Expeditionaries",
     "uniques": ["Race: Homunculus",
-      "[+2 Gold, +1 Culture] from each Trade Route"],
-    "cities": ["Perses","Halo","Andro","Cazco","Serena","Ul"]
+      "[+1] Sight <for [Scout] units>",
+      "[-25]% Culture cost of natural border growth [in all cities]"],
+    "cities": ["Persefone","Senna","Querubim","Altar","Fuku","Abbis","Matuhsaleh","Halo","Kjanna"]
+  },
+  {
+    "name": "The Onis",
+    "leaderName": "Zei Huang",
+    "adjective": ["Oni"],
+    "startBias": ["Hill"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Zei Huang",
+    
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "We aren't prepared for your future aggression. We will destroy you before you even become more stronger!",
+    "attacked": "What thing I did to you?!",
+    "defeated": "Our lives are not toys for you play with us like this.",
+    "introduction": "Welcome foreigner, I am Zei Huang, King of Onis. My people are peaceful with foreigners, until we need to fight for our lives.",
+
+    "neutralHello": "Hello, again.",
+
+    "tradeRequest": "We needs to been more near with you.",
+
+    "outerColor": [54, 160, 245],
+    "innerColor": [218, 193, 37],
+    "uniqueName": "Mountaineers",
+    "uniques": ["Race: Oni",
+      "Units ignore terrain costs when moving into any tile with Hills"],
+    "cities": ["Nyang Xi","Koung","Xi Liung","Zhou Hu","Pyong","Zen","Matsu","Okaino","Shen","Lhon","Hu Hong"]
   },
   {
     "name": "Spectator",
@@ -205,7 +291,7 @@
   {
     "name": "Barbarians",
     "uniques": ["Can only heal by pillaging","[Water] units gain the [Unable to pillage tiles] promotion", "Excluded from map editor"],
-    "outerColor": [193, 150, 54],
-    "innerColor": [136, 75, 37]
+    "outerColor": [203, 165, 113],
+    "innerColor": [155, 97, 19]
   }
 ]
