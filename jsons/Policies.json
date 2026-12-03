@@ -1,6 +1,6 @@
 [
   {
-    "name": "Piety",
+    "name": "Tradition",
     "era": "Ancient era",
     "priorities": {
       "Neutral": 10,
@@ -12,42 +12,35 @@
     ]
     "policies": [
       {
-        "name": "Oral Tradition",
-        "uniques": ["Can build [All] improvements at a [+25]% rate"]
+        "name": "Craftsmans",
+        "uniques": ["Free [Worker] appears"]
         "row": 1,
         "column": 3
       },
       {
         "name": "Mutualism",
-        "uniques": ["[+1 Production] [in all cities]", "[+5]% Production when constructing [All] buildings [in all cities]"],
-        "requires": ["Oral Tradition"],
+        "uniques": ["Can build [All] improvements at a [+25]% rate"],
+        "requires": ["Craftsmans"],
         "row": 2,
         "column": 1
-      },
-      {
-        "name": "Paternalism",
-        "uniques": ["[10]% Food is carried over after population increases [in all cities]", "[-50]% weight to this choice for AI decisions"],
-        "requires": ["Oral Tradition"],
-        "row": 2,
-        "column": 3
       },
       {
         "name": "Fertility Rites",
         "uniques": ["[+25]% Production when constructing [Settler] units [in capital]",
           "Free [Settler] appears"],
-        "requires": ["Oral Tradition"],
+        "requires": ["Craftsmans"],
         "row": 2,
         "column": 5
       },
       {
         "name": "Coalization",
-        "uniques": ["[+1 Happiness] [in all cities connected to capital]"]
+        "uniques": ["[+25]% Strength <vs [Barbarian] units>"]
         "requires": ["Mutualism", "Paternalism", "Fertility Rites"],
         "row": 3,
         "column": 3
       },
       {
-        "name": "Piety Complete",
+        "name": "Tradition Complete",
         "uniques": ["[+10]% growth [in all cities]",
           "Get the leader title of [Chieftain [leaderName]]"]
       }
@@ -55,33 +48,33 @@
   },
   {
     "name": "Honor",
-    "era": "Ancient era",
+    "era": "Classical era",
     "priorities": {
       "Neutral": 10,
       "Cultural": 5,
       "Domination": 5
     },
     "uniques": [
-      "[+3 Culture] [in capital]"
+      "[+3 Culture] [in capital]",
+      "Only available <before adopting [Barbary]>"
     ]
     "policies": [
       {
         "name": "Solidarity",
-        "uniques": ["[+1 Food] [in all cities connected to capital]"],
+        "uniques": ["[-25]% Culture cost of natural border growth [in all cities]"],
         "row": 1,
         "column": 2
       },
       {
         "name": "Public Guard",
-        "uniques": ["[+25]% Strength <vs [Barbarian] units>",
-      "Earn [50]% of killed [Barbarian] unit's [Strength] as [Culture]",
-      "Notified of new Barbarian encampments"]
+        "uniques": ["Earn [100]% of killed [Barbarian] unit's [Strength] as [Culture]",
+          "Notified of new Barbarian encampments"]
         "row": 1,
         "column": 4
       },
       {
-        "name": "Justice",
-        "uniques": ["[+1 Happiness] per [10] population [in capital]"]
+        "name": "Health Care",
+        "uniques": ["[+1 Food] [in all cities connected to capital]", "[30]% Food is carried over after population increases [in capital]"]
         "requires": ["Solidarity"],
         "row": 2,
         "column": 1
@@ -103,26 +96,28 @@
       },
       {
         "name": "Honor Complete",
-        "uniques": ["Earn [33]% of killed [Military] unit's [Strength] as [Golden Age points]",
+        "uniques": ["[+2 Happiness] [in capital]",
+          "[-10]% Unhappiness from [Population] [in all cities]",
           "Get the leader title of [[leaderName] the Great]"]
       }
     ]
   },
   {
     "name": "Barbary",
-    "era": "Ancient era",
+    "era": "Classical era",
     "priorities": {
       "Neutral": 5,
       "Cultural": 5,
       "Domination": 10
     },
     "uniques": [
-      "[-10]% maintenance costs <for [Military] units>"
+      "[+100]% Yield from pillaging tiles",
+      "Only available <before adopting [Honor]>"
     ]
     "policies": [
       {
         "name": "Tribalism",
-        "uniques": ["[+10]% Strength <vs cities> <when attacking>"],
+        "uniques": ["[+10]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>"],
         "row": 1,
         "column": 2
       },
