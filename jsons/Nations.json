@@ -250,9 +250,9 @@
 
     "outerColor": [33, 154, 247],
     "innerColor": [255, 255, 255],
-    "uniqueName": "Expeditionaries",
+    "uniqueName": "Bedouin Heritage",
     "uniques": ["Race: Homunculus",
-      "[+1] Sight <for [Scout] units>",
+      "[+1] Sight <for [Land] units>",
       "[-25]% Culture cost of natural border growth [in all cities]"],
     "cities": ["Persefone","Senna","Querubim","Altar","Fuku","Abbis","Matuhsaleh","Halo","Kjanna"]
   },
@@ -276,7 +276,7 @@
 
     "tradeRequest": "We needs to been more near with you.",
 
-    "outerColor": [54, 160, 245],
+    "outerColor": [34, 39, 177],
     "innerColor": [218, 193, 37],
     "uniqueName": "Mountaineers",
     "uniques": ["Race: Oni",
