@@ -16,7 +16,7 @@
   {
     "columnNumber": 1,
     "era": "Ancient era",
-    "buildingCost": 60,
+    "buildingCost": 50,
     "wonderCost": 175,
     "techCost": 40,
     "techs": [
@@ -50,7 +50,7 @@
   {
     "columnNumber": 2,
     "era": "Ancient era",
-    "buildingCost": 60,
+    "buildingCost": 50,
     "wonderCost": 175,
     "techCost": 45,
     "techs": [
@@ -84,9 +84,9 @@
   {
     "columnNumber": 3,
     "era": "Classical era",
-    "buildingCost": 65,
+    "buildingCost": 55,
     "wonderCost": 180,
-    "techCost": 50,
+    "techCost": 60,
     "techs": [
       {
         "name": "Sailing",
@@ -120,7 +120,7 @@
   {
     "columnNumber": 4,
     "era": "Classical era",
-    "buildingCost": 65,
+    "buildingCost": 55,
     "wonderCost": 180,
     "techCost": 75,
     "techs": [
@@ -156,9 +156,9 @@
   {
     "columnNumber": 5,
     "era": "Medieval era",
-    "buildingCost": 70,
+    "buildingCost": 55,
     "wonderCost": 185,
-    "techCost": 100,
+    "techCost": 90,
     "techs": [
       {
         "name": "Compass",
@@ -195,9 +195,9 @@
   {
     "columnNumber": 6,
     "era": "Medieval era",
-    "buildingCost": 70,
+    "buildingCost": 60,
     "wonderCost": 185,
-    "techCost": 110,
+    "techCost": 125,
     "techs": [
       {
         "name": "Physics",
@@ -226,9 +226,9 @@
   {
     "columnNumber": 7,
     "era": "Medieval era",
-    "buildingCost": 70,
+    "buildingCost": 60,
     "wonderCost": 185,
-    "techCost": 125,
+    "techCost": 165,
     "techs": [
       {
         "name": "Astronomy",
@@ -255,9 +255,9 @@
   {
     "columnNumber": 8,
     "era": "Renaissance era",
-    "buildingCost": 75,
+    "buildingCost": 65,
     "wonderCost": 190,
-    "techCost": 135,
+    "techCost": 165,
     "techs": [
       {
         "name": "Navigation",
@@ -289,9 +289,9 @@
   {
     "columnNumber": 9,
     "era": "Renaissance era",
-    "buildingCost": 75,
-    "wonderCost": 190,
-    "techCost": 150,
+    "buildingCost": 65,
+    "wonderCost": 225,
+    "techCost": 190,
     "techs": [
       {
         "name": "Placeholder",
