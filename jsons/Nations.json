@@ -135,12 +135,12 @@
     "declaringFriendship": "Eh, so... we can declare friendship?",
 
     "outerColor": [235, 125, 200],
-    "innerColor": [183, 35, 18],
-    "uniqueName": "Cushan War Canoes",
+    "innerColor": [115, 44, 84],
+    "uniqueName": "Cushan Canoe Captains",
     "uniques": ["Race: Homunculus",
-      "[+1] Movement <for [Water] units>",
-      "[+100]% Strength <for [Embarked] units>"],
-    "cities": ["Dwash","Mairoh","Sekhoi","Adalih","Walaw","Achish","Adish","Kanish","Hu hong","Meliokh"]
+      "[1] Movement point cost to embark <for [All] units>",
+      "[+200]% Strength <for [Embarked] units>"],
+    "cities": ["Dwash","Mairoh","Sekhoi","Adalih","Walaw","Achish","Adish","Kanish","Hu Hong","Meliokh"]
   },
   {
     "name": "Ouroborus",
@@ -195,7 +195,8 @@
     "outerColor": [245, 245, 245],
     "innerColor": [235, 0, 0],
     "uniqueName": "Lord of War",
-    "uniques": ["Race: Homunculus", "No damage penalty for wounded units"],
+    "uniques": ["Race: Homunculus",
+      "No damage penalty for wounded units"],
     "cities": ["Ymir","Epona's Plains","Demeter","Pantera's Coast","Mara","Prime's Jungle","Jora","Peleseti's Beach"]
   },
   {
@@ -282,6 +283,67 @@
     "uniques": ["Race: Oni",
       "Units ignore terrain costs when moving into any tile with Hills"],
     "cities": ["Nyang Xi","Koung","Xi Liung","Zhou Hu","Pyong","Zen","Matsu","Okaino","Shen","Lhon","Hu Hong"]
+  },
+  { // City-States
+    "name": "Agartha",
+    "adjective": ["Agarthian"],
+    "cityStateType": "Militaristic",
+    "startBias": ["Tundra"],
+
+    "declaringWar": "The queen of Agartha ever win over our enemies, ha ha ha ha!",
+    "attacked": "Horrible men... My valkyries will reduces you to dust!",
+    "defeated": "You are not diferent to the others mens after all...",
+
+    "outerColor": [245, 245, 255],
+    "innerColor": [39, 105, 222],
+    "uniques": ["[+10]% Strength <when fighting in [Tundra] tiles>", "[+10]% Strength <when fighting in [Tundra] tiles>"],
+    "cities": ["Agartha"]
+  },
+  {
+    "name": "Kasanje",
+    "adjective": ["Kasanje"],
+    "cityStateType": "Militaristic",
+    "startBias": ["Coast"],
+
+    "declaringWar": "It's time to you leave, sweetie.",
+    "attacked": "How dare you!",
+    "defeated": "The amphibious will fight until death. Sweetie, you not win this war!",
+
+    "outerColor": [67, 101, 168],
+    "innerColor": [134, 93, 164],
+    "uniques": ["[{Military} {Land}] units gain the [Amphibious] promotion"],
+    "cities": ["Kasanje"]
+  },
+  {
+    "name": "North Merchant Isle",
+    "adjective": ["Merchant"],
+    "cityStateType": "Militaristic",
+    "startBias": ["Coast"],
+
+    "declaringWar": "Your time is over, I'll send my mercenaries until you die!",
+    "attacked": "Our isle is not a tropical isle, you will suffer trying to conquer us!",
+    "defeated": "Well... the day is yours.",
+
+    "outerColor": [200, 76, 38],
+    "innerColor": [249, 216, 94],
+    "uniques": ["[+2] Movement <for [Embarked] units>"],
+    "cities": ["North Merchant Isle"]
+  },
+  
+  {
+    "name": "Carrotnople",
+    "adjective": ["Bunnies"],
+    "cityStateType": "Farmer",
+    "startBias": ["Grassland"],
+
+    "declaringWar": "W-we are declaring on y-you, the bunnies l-legion are marching!",
+    "attacked": "W-why me!?",
+    "defeated": "Were defeated. I have just one wish, reign us with piety, please.",
+
+    "outerColor": [118, 210, 255],
+    "innerColor": [238, 157, 37],
+    "uniques": ["[+50]% [Food] [in capital]"],
+    "cities": ["Carrotnople"]
   },
   {
     "name": "Spectator",
