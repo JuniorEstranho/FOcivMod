@@ -91,7 +91,7 @@
 		"gold": 2,
 		"percentStatBonus": {"gold": 25},
 		"hurryCostModifier": 25,
-		"specialistSlots" {"Merchant": 1},
+		"specialistSlots": {"Merchant": 1},
 		"requiredTech": "Mercantilism"
 	},
 	{
