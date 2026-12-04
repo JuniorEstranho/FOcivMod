@@ -25,6 +25,13 @@
         "column": 1
       },
       {
+        "name": "Paternalism",
+        "uniques": ["[+1 Happiness] per [10] population [in capital]"],
+        "requires": ["Craftsmans"],
+        "row": 2,
+        "column": 3
+      }?
+      {
         "name": "Fertility Rites",
         "uniques": ["[+25]% Production when constructing [Settler] units [in capital]",
           "Free [Settler] appears"],
@@ -119,38 +126,39 @@
         "name": "Tribalism",
         "uniques": ["[+10]% Strength <for [Melee] units> <when adjacent to a [Melee] unit>"],
         "row": 1,
-        "column": 2
+        "column": 3
       },
       {
-        "name": "God of War",
-        "uniques": ["[+1 Happiness] [in all non-occupied cities] <when at war>"]
-        "row": 1,
-        "column": 4
-      },
-      {
-        "name": "War Clans",
+        "name": "War Chieftains",
         "uniques": ["[+10]% Production when constructing [Melee] units [in all cities]"],
         "requires": ["Tribalism"],
         "row": 2,
         "column": 2
       },
       {
-        "name": "Military Caste",
-        "uniques": ["[+10]% Production when constructing [Barracks] buildings [in all cities]"]
-        "requires": ["God of War"],
+        "name": "Slavery",
+        "uniques": ["Earn [25]% of the damage done to [City] units as [Gold]"],
+        "requires": ["Tribalism"],
         "row": 2,
         "column": 4
       },
       {
-        "name": "Spoils of War",
-        "uniques": ["Earn [10]% of the damage done to [City] units as [Gold]", "Earn [5]% of killed [Military] unit's [Strength] as [Gold]"]
-        "requires": ["War Clans","Military Caste"],
+        "name": "War Clans",
+        "uniques": ["[+10]% Production when constructing [Barracks] buildings [in all cities]"]
+        "requires": ["War Chieftains"],
         "row": 3,
-        "column": 3
+        "column": 2
+      },
+      {
+        "name": "Coastal Raiders",
+        "uniques": ["[-33]% maintenance costs <for [Water] units>"]
+        "requires": ["Slavery"],
+        "row": 3,
+        "column": 4
       },
       {
         "name": "Barbary Complete",
-        "uniques": ["Cities are razed [2] times as fast",
+        "uniques": ["Earn [10]% of killed [Military] unit's [Strength] as [Gold]",
           "Get the leader title of [[leaderName] the Barbarian]"]
       }
     ]
