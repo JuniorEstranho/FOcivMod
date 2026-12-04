@@ -92,8 +92,8 @@
   {
     "name": "Galley",
     "unitType": "Melee Water",
-    "strength": 6,
-    "movement": 4,
+    "strength": 8,
+    "movement": 3,
     "cost": 60,
     "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
     "upgradesTo": "Trireme",
@@ -106,8 +106,8 @@
     "replaces": "Galley",
     "uniqueTo": "Cush",
     "unitType": "Ranged Water",
-    "strength": 7,
-    "rangedStrength": 8,
+    "strength": 8,
+    "rangedStrength": 10,
     "movement": 3,
     "cost": 80,
     "uniques": ["[-1] Movement <in [Ocean] tiles>", "Never appears as a Barbarian unit"],
@@ -210,14 +210,13 @@
   },
   {
     "name": "Trireme",
-    "unitType": "Melee Water",
-    "strength": 9,
-    "movement": 4,
+    "unitType": "Ranged Water",
+    "strength": 8,
+    "rangedStrength": 10,
+    "movement": 3,
     "cost": 100,
     "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
-    "upgradesTo": "Caravel",
     "requiredTech": "Sailing",
-    "obsoleteTech": "Astronomy",
     "attackSound": "metalhit"
   },
   {
@@ -256,7 +255,9 @@
     "cost": 75,
     "hurryCostModifier": 20,
     "uniques": ["[+50]% Strength <vs [Mounted] units>"],
-    "requiredTech": "Iron Working"
+    "upgradesTo": "Lancer",
+    "requiredTech": "Iron Working",
+    "obsoleteTech": "Gunpowder",
     "attackSound": "metalhit"
   },
   {
@@ -290,24 +291,10 @@
     "unitType": "Mounted",
     "movement": 5,
     "strength": 14,
-    "cost": 120,
+    "cost": 110,
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "promotions": ["Phalanx I"],
-    "requiredResource": "Goats",
-    "requiredTech": "Chivalry",
-    "attackSound": "horse"
-  },
-  {
-    "name": "Lagnollph Lancer",
-    "replaces": "Knight",
-    "uniqueTo": "Rasantes",
-    "unitType": "Mounted",
-    "movement": 4,
-    "strength": 14,
-    "cost": 100,
-    "hurryCostModifier": 30,
-    "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>", "[+50]% Strength <vs [Mounted] units>"],
     "requiredResource": "Goats",
     "requiredTech": "Chivalry",
     "attackSound": "horse"
@@ -319,7 +306,7 @@
     "unitType": "Mounted",
     "movement": 4,
     "strength": 16,
-    "cost": 120,
+    "cost": 110,
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus"],
     "requiredResource": "Goats",
@@ -333,7 +320,9 @@
     "strength": 15,
     "cost": 100,
     "hurryCostModifier": 20,
+    "upgradesTo": "Musketman",
     "requiredTech": "Steel",
+    "obsoleteTech": "Gunpowder",
     "requiredResource": "Iron",
     "attackSound": "metalhit"
   },
@@ -347,7 +336,9 @@
     "cost": 100,
     "hurryCostModifier": 20,
     "uniques": ["Ignores Zone of Control"],
+    "upgradesTo": "Musketman",
     "requiredTech": "Steel",
+    "obsoleteTech": "Gunpowder",
     "requiredResource": "Iron"
     "attackSound": "metalhit"
   },
@@ -374,6 +365,53 @@
     "requiredResource": "Copper"
     "attackSound": "crossbow"
   },
+  {
+    "name": "Musketman",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 19,
+    "cost": 140,
+    "hurryCostModifier": 20,
+    "requiredTech": "Gunpowder",
+    "attackSound": "shot"
+  },
+  {
+    "name": "Bunny Legion",
+    "uniqueTo": "Bunnies",
+    "replaces": "Musketman",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 20,
+    "cost": 140,
+    "hurryCostModifier": 20,
+    "promotions": ["Drill"],
+    "requiredTech": "Gunpowder",
+    "attackSound": "shot"
+  },
+  {
+    "name": "Lancer",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 17,
+    "cost": 165,
+    "hurryCostModifier": 20,
+    "uniques": ["[+50]% Strength <vs [Mounted] units>","Can move after attacking","No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
+    "requiredTech": "Gunpowder",
+    "attackSound": "horse"
+  },
+  {
+    "name": "Lagnollph Lancer",
+    "uniqueTo": "Rasantes",
+    "replaces": "Lancer",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 17,
+    "cost": 155,
+    "hurryCostModifier": 20,
+    "uniques": ["[+50]% Strength <vs [Mounted] units>","Can move after attacking","No defensive terrain bonus"],
+    "requiredTech": "Gunpowder",
+    "attackSound": "horse"
+  },
   { // Great Person
     "name": "Great General",
     "unitType": "Civilian",
@@ -386,7 +424,7 @@
     "name": "Great Scientist",
     "unitType": "Civilian",
     "movement": 2,
-    "uniques": ["Can hurry technology research <by consuming this unit>",
+    "uniques": ["Can hurry technology research",
       "Can instantly construct a [Academy] improvement <by consuming this unit>",
       "Is part of Great Person group [Great Person]","Great Person - [Science]", "Unbuildable","Uncapturable"]
   },
