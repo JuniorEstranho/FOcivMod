@@ -30,7 +30,7 @@
         "requires": ["Craftsmans"],
         "row": 2,
         "column": 3
-      }?
+      },
       {
         "name": "Fertility Rites",
         "uniques": ["[+25]% Production when constructing [Settler] units [in capital]",
