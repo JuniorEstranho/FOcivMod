@@ -29,6 +29,7 @@
 		"name": "Breeders",
 		"uniqueTo": "Cataclysm",
 		"replaces": "Nursery",
+		"food": 1,
 		"happiness": 1,
 		"cost": 30,
 		"hurryCostModifier": 10,
@@ -56,10 +57,9 @@
 	{    // Column 1
 		"name": "Garden",
 		"happiness": 2,
-		"culture": 1,
 		"hurryCostModifier": 25,
 		"maintenance": 1,
-		"uniques": ["Must be next to [Fresh water]", "Destroyed when the city is captured"],
+		"uniques": ["Must be next to [Fresh water]", "[+25]% Great Person generation [in this city]"],
 		"requiredTech": "Polytheism"
 	},
 	{
@@ -89,8 +89,9 @@
 	{
 		"name": "Market",
 		"gold": 2,
-		"percentStatBonus": {"gold": 33},
+		"percentStatBonus": {"gold": 25},
 		"hurryCostModifier": 25,
+		"specialistSlots" {"Merchant": 1},
 		"requiredTech": "Mercantilism"
 	},
 	{
@@ -99,7 +100,7 @@
 		"hurryCostModifier": 0,
 		"uniques": ["[+1 Food] from [Deer] tiles [in this city]","[+1 Gold] from [Furs] tiles [in this city]"],
 		"requiredNearbyImprovedResources": ["Deer","Furs"],
-		"requiredTech": "Mercantilism",
+		"requiredTech": "Mercantilism"
 	},
 	{
 		"name": "Barracks",
@@ -219,10 +220,9 @@
 		"name": "Water Mill",
 		"food": 2,
 		"production": 1,
-		"maintenance": 1, 
+		"maintenance": 2, 
 		"hurryCostModifier": 25,
 		"uniques": ["Must be next to [Fresh water]"],
-		"requiredBuilding": "Garden",
 		"requiredTech": "Construction"
 	},
 	{
@@ -230,6 +230,7 @@
 		"maintenance": 2,
 		"hurryCostModifier": 25,
 		"uniques": ["Connects trade routes over water","[+1 Production, +1 Gold] from [Water resource] tiles [in this city]", "Must be next to [Coast]"],
+		"requiredBuilding": "Lighthouse",
 		"requiredTech": "Compass"
 	},
 	{
@@ -246,6 +247,7 @@
 		"culture": 3,
 		"maintenance": 1,
 		"hurryCostModifier": 25,
+		"specialistSlots": {"Artist": 2},
 		"requiredBuilding": "Monument",
 		"requiredTech": "Drama and Poetry"
 	},
@@ -254,6 +256,7 @@
 		"gold": 2,
 		"hurryCostModifier": 25,
 		"percentStatBonus": {"gold": 33},
+		"specialistSlots": {"Merchant": 2},
 		"requiredBuilding": "Market",
 		"requiredTech": "Banking"
 	},
@@ -278,18 +281,17 @@
 	{
 		"name": "Bewery",
 		"happiness": 2,
-		"food": 1,
 		"maintenance": 1,
 		"hurryCostModifier": 25,
-		"requiredBuilding": "Circus",
 		"requiredNearbyImprovedResources": ["Wheat","Wine"]
 		"requiredTech": "Chivalry"
 	},
 	{
 		"name": "University",
 		"percentStatBonus": {"science": 25},
-		"maintenance": 2,
+		"maintenance": 3,
 		"hurryCostModifier": 50,
+		"specialistSlots": {"Scientist": 2},
 		"uniques": ["[+2 Science] from [Jungle] tiles [in this city]"],
 		"requiredBuilding": "Library",
 		"requiredTech": "Education"
@@ -298,15 +300,17 @@
 		"name": "Workshop",
 		"production": 2,
 		"percentStatBonus": {"production": 10},
-		"maintenance": 1,
+		"maintenance": 2,
 		"hurryCostModifier": 25,
+		"specialistSlots": {"Engineer": 1},
 		"requiredTech": "Iron Working"
 	},
 	{
 		"name": "Opera House",
 		"culture": 3,
-		"maintenance": 1,
+		"maintenance": 2,
 		"hurryCostModifier": 25,
+		"specialistSlots": {"Artist": 2},
 		"requiredBuilding": "Amphitheater",
 		"requiredTech": "Acoustics"
 	},
@@ -318,7 +322,15 @@
 		"uniques": ["[+10]% Strength <vs [Water] units> <for [Water] units>", "[+1] Movement <for [Water] units>", "Must be next to [Coast]"],
 		"requiredTech": "Metal Casting"
 	},
-	{    // Renaissance Era 
+	{    // Renaissance Era
+		"name": "Arsenal",
+		"maintenance": 1,
+		"hurryCostModifier": 25,
+		"uniques": ["New [Military] units start with [15] XP [in this city]"],
+		"requiredBuilding": "Barracks",
+		"requiredTech": "Steel"
+	},
+	{
 		"name": "Seaport",
 		"maintenance": 2,
 		"hurryCostModifier": 25,
@@ -327,20 +339,29 @@
 		"requiredTech": "Navigation"
 	},
 	{
-		"name": "Theatre",
-		"happiness": 3,
-		"maintenance": 1,
-		"hurryCostModifier": 25,
-		"requiredBuilding": "Circus",
-		"requiredTech": "Architecture"
-	},
-	{
 		"name": "White Lady",
-		"IsWonder": true,
+		"isWonder": true,
 		"culture": 3,
 		"happiness": 3,
 		"hurryCostModifier": 25,
 		"uniques": ["Must be next to [Hill]"],
 		"requiredTech": "Architecture"
+	},
+	{
+		"name": "Museum",
+		"culture": 3,
+		"maintenance": 2,
+		"hurryCostModifier": 25,
+		"specialistSlots": {"Artist": 2},
+		"requiredBuilding": "Opera House",
+		"requiredTech": "Archaeology"
+	},
+	{
+		"name": "Theatre",
+		"happiness": 4,
+		"maintenance": 1,
+		"hurryCostModifier": 25,
+		"requiredBuilding": "Circus",
+		"requiredTech": "Printing Press"
 	}
 ]
