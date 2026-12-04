@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Cultured",
+    "friendBonusUniques": [
+      "[+3 Culture] <before the [Medieval era]>",
+      "[+6 Culture] <starting from the [Medieval era]> <before the [Industrial era]>",
+      "[+13 Culture] <starting from the [Industrial era]>"
+    ],
+    "allyBonusUniques": [
+      "[+6 Culture] <before the [Medieval era]>",
+      "[+12 Culture] <starting from the [Medieval era]> <before the [Industrial era]>",
+      "[+26 Culture] <starting from the [Industrial era]>"
+    ],
+    "color": [139, 96, 255]
+  },
+  {
+    "name": "Farmer",
+    "friendBonusUniques": ["[+2 Food] [in capital]"],
+    "allyBonusUniques": ["[+2 Food] [in capital]", "[+1 Food] [in all cities]"],
+    "color": [150, 101, 54]
+  },
+  {
+    "name": "Maritime",
+    "friendBonusUniques": ["[+2 Food] [in capital]"],
+    "allyBonusUniques": ["[+2 Food] [in capital]", "[+1 Food] [in all cities]"],
+    "uniques": ["Start bias [Coast]"],
+    "color": [56, 255, 112]
+  },
+  {
+    "name": "Industrial",
+    "friendBonusUniques": ["[+3 Production] [in capital]"],
+    "allyBonusUniques": ["[+3 Production] [in capital]", "[+2 Production] [in all cities]"],
+    "color": [116, 116, 116]
+  },
+  {
+    "name": "Militaristic",
+    "friendBonusUniques": ["Provides [{non-[Scout]} {Military} {Land}] units every ≈[20] turns"],
+    "allyBonusUniques": ["Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns"],
+    "color": [255, 0, 0]
+  }
+]
