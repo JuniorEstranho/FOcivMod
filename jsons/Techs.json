@@ -33,7 +33,8 @@
       {
         "name": "Mysticism",
         "row": 8,
-        "prerequisites": ["Agriculture"]
+        "prerequisites": ["Agriculture"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       },
       {
         "name": "Pottery",
@@ -67,7 +68,8 @@
       {
         "name": "Polytheism",
         "row": 5,
-        "prerequisites": ["Mysticism"]
+        "prerequisites": ["Mysticism"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       },
       {
         "name": "Mathematics",
@@ -84,9 +86,9 @@
   {
     "columnNumber": 3,
     "era": "Classical era",
-    "buildingCost": 55,
+    "buildingCost": 60,
     "wonderCost": 180,
-    "techCost": 95,
+    "techCost": 110,
     "techs": [
       {
         "name": "Sailing",
@@ -102,7 +104,7 @@
         "name": "Writing",
         "row": 7,
         "prerequisites": ["Mathematics", "Polytheism"],
-        "uniques": ["Enables establishment of embassies"]
+        "uniques": ["Enables establishment of embassies", "[+100]% weight to this choice for AI decisions"]
       },
       {
         "name": "Currency",
@@ -120,9 +122,9 @@
   {
     "columnNumber": 4,
     "era": "Classical era",
-    "buildingCost": 55,
+    "buildingCost": 75,
     "wonderCost": 180,
-    "techCost": 125,
+    "techCost": 175,
     "techs": [
       {
         "name": "Optics",
@@ -149,16 +151,16 @@
         "name": "Engineering",
         "row": 9,
         "prerequisites": ["Construction"],
-        "uniques": ["Roads connect tiles across rivers"]
+        "uniques": ["Roads connect tiles across rivers", "[+100]% weight to this this for AI decisions"]
       }
     ]
   },
   {
     "columnNumber": 5,
     "era": "Medieval era",
-    "buildingCost": 55,
+    "buildingCost": 85,
     "wonderCost": 185,
-    "techCost": 185,
+    "techCost": 250,
     "techs": [
       {
         "name": "Compass",
@@ -188,16 +190,17 @@
       {
         "name": "Bronze Working",
         "row": 8,
-        "prerequisites": ["Engineering"]
+        "prerequisites": ["Engineering"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       }
     ]
   },
   {
     "columnNumber": 6,
     "era": "Medieval era",
-    "buildingCost": 60,
+    "buildingCost": 95,
     "wonderCost": 185,
-    "techCost": 225,
+    "techCost": 375,
     "techs": [
       {
         "name": "Physics",
@@ -219,16 +222,17 @@
       {
         "name": "Iron Working",
         "row": 7,
-        "prerequisites": ["Bronze Working"]
+        "prerequisites": ["Bronze Working"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       }
     ]
   },
   {
     "columnNumber": 7,
     "era": "Medieval era",
-    "buildingCost": 60,
-    "wonderCost": 185,
-    "techCost": 285,
+    "buildingCost": 100,
+    "wonderCost": 200,
+    "techCost": 410,
     "techs": [
       {
         "name": "Astronomy",
@@ -238,7 +242,8 @@
       {
         "name": "Guilds",
         "row": 4,
-        "prerequisites": ["Chivalry", "Education"]
+        "prerequisites": ["Chivalry", "Education"],
+        "uniques": ["Enables Open Borders agreements <Civilopedia link [Tutorials/Open Borders]>"]
       },
       {
         "name": "Acoustics",
@@ -248,16 +253,17 @@
       {
         "name": "Metal Casting",
         "row": 7,
-        "prerequisites": ["Iron Working"]
+        "prerequisites": ["Iron Working"],
+        "uniques": ["[-50]% weight to this  choice for AI decisions"]
       }
     ]
   },
   {
     "columnNumber": 8,
     "era": "Renaissance era",
-    "buildingCost": 65,
-    "wonderCost": 190,
-    "techCost": 345,
+    "buildingCost": 115,
+    "wonderCost": 210,
+    "techCost": 465,
     "techs": [
       {
         "name": "Navigation",
@@ -282,24 +288,53 @@
       {
         "name": "Steel",
         "row": 8,
-        "prerequisites": ["Metal Casting"]
+        "prerequisites": ["Metal Casting"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       }
     ]
   },
   {
     "columnNumber": 9,
     "era": "Renaissance era",
-    "buildingCost": 65,
+    "buildingCost": 120,
     "wonderCost": 225,
-    "techCost": 395,
+    "techCost": 550,
+    "techs": [
+      {
+        "name": "Scientific Theory",
+        "row": 3,
+        "prerequisites": ["Navigation", "Economics"]
+      },
+      {
+        "name": "Archaeology",
+        "row": 4,
+        "prerequisites": ["Economics", "Architecture"]
+      },
+      {
+        "name": "Printing Press",
+        "row": 6,
+        "prerequisites": ["Architecture", "Machinery"]
+      },
+      {
+        "name": "Gunpowder",
+        "row": 8,
+        "prerequisites": ["Machinery", "Steel"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"],
+      }
+    ]
+  },
+  {
+    "columnNumber": 10,
+    "era": "Renaissance era",
+    "buildingCost": 130,
+    "wonderCost": 225,
+    "techCost": 700,
     "techs": [
       {
         "name": "Placeholder",
-        "row": 5,
-        "prerequisites": ["Navigation", "Economics", "Architecture", "Machinery", "Steel"],
-        "uniques": ["Can be continually researched"],
-        "cost": 600
-      },
+        "row": 6,
+        "prerequisites": ["Scientific Theory", "Archaeology", "Printing Press", "Gunpowder"]
+      }
     ]
   }
 ]
