@@ -72,7 +72,7 @@
         "uniques": ["[-50]% weight to this choice for AI decisions"]
       },
       {
-        "name": "Mathematics",
+        "name": "Calendar",
         "row": 9,
         "prerequisites": ["Pottery"]
       },
@@ -103,14 +103,13 @@
       {
         "name": "Writing",
         "row": 7,
-        "prerequisites": ["Mathematics", "Polytheism"],
+        "prerequisites": ["Calendar", "Polytheism"],
         "uniques": ["Enables establishment of embassies", "[+100]% weight to this choice for AI decisions"]
       },
       {
-        "name": "Currency",
+        "name": "Mathematics",
         "row": 9,
-        "prerequisites": ["Mathematics"],
-        "uniques": ["Enables conversion of city production to [Gold]"]
+        "prerequisites": ["Calendar"]
       },
       {
         "name": "Construction",
@@ -143,15 +142,15 @@
         "prerequisites": ["Writing"]
       },
       {
-        "name": "Mercantilism",
+        "name": "Currency",
         "row": 7,
-        "prerequisites": ["Currency"]
+        "prerequisites": ["Mathematics"]
       },
       {
         "name": "Engineering",
         "row": 9,
         "prerequisites": ["Construction"],
-        "uniques": ["Roads connect tiles across rivers", "[+100]% weight to this this for AI decisions"]
+        "uniques": ["Roads connect tiles across rivers", "[+100]% weight to this for AI decisions"]
       }
     ]
   },
@@ -183,9 +182,9 @@
         "prerequisites": ["Philosophy"]
       },
       {
-        "name": "Banking",
+        "name": "Mercantilism",
         "row": 7,
-        "prerequisites": ["Mercantilism"]
+        "prerequisites": ["Currency"]
       },
       {
         "name": "Bronze Working",
@@ -215,7 +214,7 @@
       {
         "name": "Education",
         "row": 6,
-        "prerequisites": ["Theology", "Banking"],
+        "prerequisites": ["Theology", "Mercantilism"],
         "uniques": ["Enables conversion of city production to [Science]",
           "Enables Research agreements <Civilopedia link [Tutorials/Research Agreements]>"]
       },
@@ -252,9 +251,9 @@
       },
       {
         "name": "Metal Casting",
-        "row": 7,
+        "row": 8,
         "prerequisites": ["Iron Working"],
-        "uniques": ["[-50]% weight to this  choice for AI decisions"]
+        "uniques": ["[-50]% weight to this choice for AI decisions"]
       }
     ]
   },
@@ -267,13 +266,14 @@
     "techs": [
       {
         "name": "Navigation",
-        "row": 2,
+        "row": 1,
         "prerequisites": ["Astronomy"]
       },
       {
-        "name": "Economics",
+        "name": "Banking",
         "row": 4,
-        "prerequisites": ["Guilds"]
+        "prerequisites": ["Guilds"],
+        "uniques": ["Enables conversion of city production to [Gold]"]
       },
       {
         "name": "Architecture",
@@ -301,14 +301,10 @@
     "techCost": 550,
     "techs": [
       {
-        "name": "Scientific Theory",
+        "name": "Economics",
         "row": 3,
-        "prerequisites": ["Navigation", "Economics"]
-      },
-      {
-        "name": "Archaeology",
-        "row": 4,
-        "prerequisites": ["Economics", "Architecture"]
+        "prerequisites": ["Navigation", "Banking"],
+        "uniques": ["[-50]% weight to this choice for AI decisions"],
       },
       {
         "name": "Printing Press",
@@ -320,20 +316,64 @@
         "row": 8,
         "prerequisites": ["Machinery", "Steel"],
         "uniques": ["[-50]% weight to this choice for AI decisions"],
-      }
+      },
     ]
   },
   {
     "columnNumber": 10,
-    "era": "Renaissance era",
+    "era": "Industrial era",
     "buildingCost": 130,
     "wonderCost": 225,
     "techCost": 700,
     "techs": [
       {
+        "name": "Industrialization",
+        "row": 2,
+        "prerequisites": ["Economics"]
+      },
+      {
+        "name": "Metallurgy",
+        "row": 7,
+        "prerequisites": ["Printing Press", "Gunpowder"]
+      },
+      {
+        "name": "Chemistry",
+        "row": 8,
+        "prerequisites": ["Gunpowder", "Steel"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 11,
+    "era": "Industrial era",
+    "buildingCost": 140,
+    "wonderCost": 225,
+    "techCost": 925,
+    "techs": [
+      {
+        "name": "Military Science",
+        "row": 5,
+        "prerequisites": ["Industrialization", "Metallurgy", "Chemistry"]
+      },
+      {
+        "name": "Fertilizer",
+        "row": 8,
+        "prerequisites": ["Chemistry"]
+      }
+    ]
+  },
+  {
+    "columnNumber": 12,
+    "era": "Industrial era",
+    "buildingCost": 150,
+    "wonderCost": 240,
+    "techCost": 1125,
+    "techs": [
+      {
         "name": "Placeholder",
-        "row": 6,
-        "prerequisites": ["Scientific Theory", "Archaeology", "Printing Press", "Gunpowder"]
+        "row": 5,
+        "prerequisites": ["Industrialization", "Military Science", "Fertilizer"],
+        "uniques": ["Can be continually researched"]
       }
     ]
   }
