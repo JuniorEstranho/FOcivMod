@@ -14,8 +14,19 @@
     "name": "Worker",
     "unitType": "Civilian",
     "movement": 2,
-    "cost": 70,
-    "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action"],
+    "cost": 50,
+    "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action",
+    "[This Unit] takes [2] damage <upon turn end> <hidden from users>", "Can only heal by pillaging <hidden from users>"],
+    "requiredTech": "Agriculture"
+  },
+  {
+    "name": "Slave Worker",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 50,
+    "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action", "Slave Unit",
+    "[This Unit] takes [1] damage <upon turn end> <hidden from users>", "Can only heal by pillaging <hidden from users>"],
+    "requiredResource": "Slaves",
     "requiredTech": "Agriculture"
   },
   {
@@ -459,6 +470,7 @@
     "cost": 160,
     "hurryCostModifier": 10,
     "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Must set up to ranged attack","No defensive terrain bonus"],
+    "requiredTech": "Chemistry",
     "attackSound": "cannon"
   },
   {
@@ -469,6 +481,7 @@
     "cost": 175,
     "hurryCostModifier": 10,
     "uniques": ["[-33]% Strength <vs cities> <when attacking>","Can move after attacking", "No defensive terrain bonus"],
+    "requiredTech": "Military Science",
     "attackSound": "cavalry"
   },
   { // Great Person
