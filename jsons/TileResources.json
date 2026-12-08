@@ -1,4 +1,16 @@
 [
+	// Stats resources (and others)
+  {	
+	  "name": "Trade Routes",
+	  "resourceType": "Strategic",
+	  "uniques": ["Not shown on world screen <without [Trade Routes]>","Doesn't generate naturally","Cannot be traded","Excluded from map editor"]
+  },
+  {
+	  "name": "Slaves",
+	  "resourceType": "Strategic",
+	  "uniques": ["AI will sell at [100] Gold","AI will buy at [100] Gold",
+		  "Doesn't generate naturally","Excluded from map editor"]
+  },
 	// Bonus resources
   {
 		"name": "Cattle",
@@ -75,15 +87,6 @@
 		"improvement": "Fishing Boats",
 		"uniques": ["Generated on every [10] tiles <in [{Featureless} {Coast}] tiles>"]
 	},
-  {
-    "name": "Crab",
-		"resourceType": "Bonus",
-		"terrainsCanBeFoundOn": ["Coast"],
-		"food": 1,
-    "improvementStats": {"food": 1},
-		"improvement": "Fishing Boats",
-		"uniques": ["Generated on every [18] tiles <in [{Featureless} {Coast}] tiles>"]
-  },
 
 	// Strategic resources
 	{
@@ -315,6 +318,15 @@
 		"uniques": ["[+15]% Production when constructing [All] wonders [in this city]",
       "Special placement during map generation",
       "Doesn't generate naturally <in [{Grassland} {Fresh Water}] tiles>"]
+	},
+	{
+		"name": "Crab",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Coast"],
+		"food": 1,
+		"improvementStats": {"food": 1},
+		"improvement": "Fishing Boats",
+		"uniques": ["Generated on every [18] tiles <in [{Featureless} {Coast}] tiles>"]
 	},
 	{
 		"name": "Whales",
