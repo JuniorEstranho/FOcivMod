@@ -84,7 +84,7 @@
     "name": "Work Boats",
     "unitType": "Civilian Water",
     "movement": 3,
-    "cost": 64,
+    "cost": 50,
     "uniques": ["May create improvements on water resources", "Cannot enter ocean tiles","Uncapturable","Automation is a primary action"],
     "requiredTech": "Fishing"
   },
@@ -118,7 +118,7 @@
     "replaces": "Archer",
     "unitType": "Archery",
     "strength": 4,
-    "rangedStrength": 6,
+    "rangedStrength": 7,
     "range": 1,
     "movement": 2,
     "cost": 36,
@@ -142,6 +142,33 @@
     "attackSound": "arrow"
   },
   {
+    "name": "Galley",
+    "unitType": "Melee Water",
+    "strength": 7,
+    "movement": 3,
+    "cost": 60,
+    "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
+    "upgradesTo": "Trireme",
+    "requiredTech": "Sailing",
+    "obsoleteTech": "Optics",
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Galleass",
+    "replaces": "Galley",
+    "uniqueTo": "Cush",
+    "unitType": "Ranged Water",
+    "strength": 7,
+    "rangedStrength": 9,
+    "movement": 3,
+    "cost": 75,
+    "uniques": ["[+1] Sight"],
+    "upgradesTo": "Caravel",
+    "requiredTech": "Sailing",
+    "obsoleteTech": "Astronomy",
+    "attackSound": "arrow"
+  },
+  {
     "name": "Goat Rider",
     "unitType": "Mounted",
     "strength": 11,
@@ -153,6 +180,16 @@
     "requiredTech": "Horseback Riding",
     "obsoleteTech": "Chivalry",
     "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Caravan",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 100,
+    "hurryCostModifier": 30,
+    "uniques": ["Can undertake a trade mission with City-State, giving a large sum of gold and [10] Influence", "No Sight","Can only be built","[-33]% Gold from Great Merchant trade missions <hidden from users>","Uncapturable"],
+    "requiredResource": "Trade Routes",
+    "requiredTech": "Animal Husbandry"
   },
   {
     "name": "Battering Ram",
@@ -201,9 +238,9 @@
     "strength": 8,
     "movement": 5,
     "cost": 100,
-    "uniques": ["Can move after attacking", "[+1] Sight"],
+    "uniques": ["[+20]% Strength <vs [Water] units>", "Can move after attacking"],
     "upgradesTo": "Caravel",
-    "requiredTech": "Sailing",
+    "requiredTech": "Optics",
     "obsoleteTech": "Astronomy",
     "attackSound": "horse"
   },
@@ -217,33 +254,6 @@
     "upgradesTo": "Crossbowman",
     "requiredTech": "Engineering",
     "obsoleteTech": "Machinery",
-    "attackSound": "arrow"
-  },
-  {
-    "name": "Galley",
-    "unitType": "Melee Water",
-    "strength": 7,
-    "movement": 3,
-    "cost": 60,
-    "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
-    "upgradesTo": "Trireme",
-    "requiredTech": "Sailing",
-    "obsoleteTech": "Astronomy",
-    "attackSound": "nonmetalhit"
-  },
-  {
-    "name": "Galleass",
-    "replaces": "Galley",
-    "uniqueTo": "Cush",
-    "unitType": "Ranged Water",
-    "strength": 7,
-    "rangedStrength": 9,
-    "movement": 3,
-    "cost": 75,
-    "uniques": ["[-1] Movement <in [Ocean] tiles>", "Never appears as a Barbarian unit"],
-    "upgradesTo": "Caravel",
-    "requiredTech": "Sailing",
-    "obsoleteTech": "Astronomy",
     "attackSound": "arrow"
   },
   {
@@ -269,7 +279,7 @@
     "uniques": ["[+50]% Strength <vs [Mounted] units>"],
     "upgradesTo": "Lancer",
     "requiredTech": "Iron Working",
-    "obsoleteTech": "Gunpowder",
+    "obsoleteTech": "Metallurgy",
     "attackSound": "metalhit"
   },
   {
@@ -279,7 +289,6 @@
     "strength": 11,
     "rangedStrength": 12,
     "cost": 120,
-    "hurryCostModifier": 10,
     "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Must set up to ranged attack","No defensive terrain bonus"],
     "requiredTech": "Physics",
     "attackSound": "throw"
@@ -293,7 +302,9 @@
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "requiredResource": "Goats",
+    "upgradesTo": "Cavalry",
     "requiredTech": "Chivalry",
+    "obsoleteTech": "Military Science",
     "attackSound": "horse"
   },
   {
@@ -308,7 +319,9 @@
     "uniques": ["Can move after attacking", "No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
     "promotions": ["Phalanx I"],
     "requiredResource": "Goats",
+    "upgradesTo": "Cavalry",
     "requiredTech": "Chivalry",
+    "obsoleteTech": "Military Science",
     "attackSound": "horse"
   },
   {
@@ -322,7 +335,9 @@
     "hurryCostModifier": 30,
     "uniques": ["Can move after attacking", "No defensive terrain bonus"],
     "requiredResource": "Goats",
+    "upgradesTo": "Cavalry",
     "requiredTech": "Chivalry",
+    "obsoleteTech": "Military Science",
     "attackSound": "horse"
   },
   {
@@ -347,7 +362,7 @@
     "strength": 15,
     "cost": 100,
     "hurryCostModifier": 20,
-    "uniques": ["Ignores Zone of Control"],
+    "uniques": ["[+25]% Strength <vs [Gunpowder] units>", "Ignores Zone of Control"],
     "upgradesTo": "Musketman",
     "requiredTech": "Steel",
     "obsoleteTech": "Gunpowder",
@@ -361,8 +376,19 @@
     "strength": 16,
     "cost": 125,
     "hurryCostModifier": 25,
-    "uniques": ["[+1] Sight", "Withdraws before melee combat <with [40]% chance>"],
+    "uniques": ["[+1] Sight", "Withdraws before melee combat <with [60]% chance>"],
     "requiredTech": "Astronomy"
+    "attackSound": "cannon"
+  },
+  {
+    "name": "Privateer",
+    "unitType": "Melee Water",
+    "movement": 4,
+    "strength": 19,
+    "cost": 150,
+    "hurryCostModifier": 20,
+    "uniques": ["May capture killed [Water] units"],
+    "requiredTech": "Navigation",
     "attackSound": "cannon"
   },
   {
@@ -418,11 +444,32 @@
     "unitType": "Mounted",
     "movement": 5,
     "strength": 17,
-    "cost": 155,
+    "cost": 150,
     "hurryCostModifier": 20,
     "uniques": ["[+50]% Strength <vs [Mounted] units>","Can move after attacking","No defensive terrain bonus"],
     "requiredTech": "Metallurgy",
     "attackSound": "horse"
+  },
+  {
+    "name": "Cannon",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 14,
+    "rangedStrength": 18,
+    "cost": 160,
+    "hurryCostModifier": 10,
+    "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Must set up to ranged attack","No defensive terrain bonus"],
+    "attackSound": "cannon"
+  },
+  {
+    "name": "Cavalry",
+    "unitType": "Mounted",
+    "strength": 20,
+    "movement": 4,
+    "cost": 175,
+    "hurryCostModifier": 10,
+    "uniques": ["[-33]% Strength <vs cities> <when attacking>","Can move after attacking", "No defensive terrain bonus"],
+    "attackSound": "cavalry"
   },
   { // Great Person
     "name": "Great General",
@@ -447,5 +494,13 @@
     "uniques": ["Empire enters a [8]-turn Golden Age <by consuming this unit>",
       "Can instantly construct a [Landmark] improvement <by consuming this unit>",
       "Is part of Great Person group [Great Person]","Great Person - [Culture]", "Unbuildable","Uncapturable"]
+  },
+  {
+    "name": "Great Merchant",
+    "unitType": "Civilian",
+    "movement": 2,
+    "uniques": ["Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+      "Can instantly construct a [Customs house] improvement <by consuming this unit>",
+      "Is part of Great Person group [Great Person]","Great Person - [Gold]", "Unbuildable","Uncapturable"]
   }
 ]
