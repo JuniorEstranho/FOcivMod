@@ -348,15 +348,6 @@
 		"requiredTech": "Architecture"
 	},
 	{
-		"name": "Museum",
-		"culture": 3,
-		"maintenance": 2,
-		"hurryCostModifier": 25,
-		"specialistSlots": {"Artist": 2},
-		"requiredBuilding": "Opera House",
-		"requiredTech": "Archaeology"
-	},
-	{
 		"name": "Theatre",
 		"happiness": 4,
 		"maintenance": 1,
