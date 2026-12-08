@@ -70,12 +70,11 @@
     "uniqueTo": "Primordial",
     "replaces": "Spearman",
     "unitType": "Sword",
-    "strength": 9,
+    "strength": 10,
     "movement": 2,
     "cost": 56,
     "hurryCostModifier": 15,
     "uniques": ["[+50]% Strength <vs [Mounted] units>"],
-    "promotions": ["Cover I"],
     "upgradesTo": "Pikeman",
     "requiredTech": "Trapping",
     "obsoleteTech": "Metal Casting",
@@ -88,33 +87,6 @@
     "cost": 64,
     "uniques": ["May create improvements on water resources", "Cannot enter ocean tiles","Uncapturable","Automation is a primary action"],
     "requiredTech": "Fishing"
-  },
-  {
-    "name": "Galley",
-    "unitType": "Melee Water",
-    "strength": 8,
-    "movement": 3,
-    "cost": 60,
-    "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
-    "upgradesTo": "Trireme",
-    "requiredTech": "Rowing",
-    "obsoleteTech": "Astronomy",
-    "attackSound": "nonmetalhit"
-  },
-  {
-    "name": "Galleass",
-    "replaces": "Galley",
-    "uniqueTo": "Cush",
-    "unitType": "Ranged Water",
-    "strength": 8,
-    "rangedStrength": 10,
-    "movement": 3,
-    "cost": 80,
-    "uniques": ["[-1] Movement <in [Ocean] tiles>", "Never appears as a Barbarian unit"],
-    "upgradesTo": "Caravel",
-    "requiredTech": "Rowing",
-    "obsoleteTech": "Astronomy",
-    "attackSound": "arrow"
   },
   { // Unique unit for Barbarians
     "name": "Mermaid Raider",
@@ -185,16 +157,55 @@
   {
     "name": "Battering Ram",
     "unitType": "Siege",
-    "strength": 9,
+    "strength": 8,
     "movement": 2,
-    "cost": 75,
+    "cost": 60,
     "hurryCostModifier": 10,
-    "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Can only attack [City] units","No defensive terrain bonus","Never appears as a Barbarian unit"],
+    "uniques": ["[+300]% Strength <vs cities> <when attacking>", "Can only attack [City] units","No defensive terrain bonus","[-25]% Strength <when defending>"],
     "promotions": ["Cover I"],
-    "upgradesTo": "Catapult",    
+    "upgradesTo": "Trebuchet",    
     "requiredTech": "The Wheel",
     "obsoleteTech": "Physics",
     "attackSound": "metalhit"
+  },
+  {
+    "name": "Catapult",
+    "unitType": "Siege",
+    "strength": 8,
+    "rangedStrength": 9,
+    "movement": 2,
+    "cost": 75,
+    "uniques": ["[+200]% Strength <vs cities> <when attacking>", "Must set up to ranged attack","No defensive terrain bonus","Never appears as a Barbarian unit"],
+    "requiredTech": "Mathematics",
+    "upgradesTo": "Trebuchet",
+    "obsoleteTech": "Physics",
+    "attackSound": "throw"
+  },
+  {
+    "name": "Trireme",
+    "unitType": "Ranged Water",
+    "strength": 8,
+    "movement": 4,
+    "cost": 100,
+    "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
+    "upgradesTo": "Caravel",
+    "requiredTech": "Optics",
+    "obsoleteTech": "Astronomy",
+    "attackSound": "metalhit"
+  },
+  {
+    "name": "Narwhal Cavalry",
+    "replaces": "Trireme",
+    "uniqueTo": "Atlantis",
+    "unitType": "Ranged Water",
+    "strength": 8,
+    "movement": 5,
+    "cost": 100,
+    "uniques": ["Can move after attacking", "[+1] Sight"],
+    "upgradesTo": "Caravel",
+    "requiredTech": "Sailing",
+    "obsoleteTech": "Astronomy",
+    "attackSound": "horse"
   },
   {
     "name": "Longbowman",
@@ -209,30 +220,31 @@
     "attackSound": "arrow"
   },
   {
-    "name": "Trireme",
-    "unitType": "Ranged Water",
-    "strength": 8,
-    "rangedStrength": 10,
+    "name": "Galley",
+    "unitType": "Melee Water",
+    "strength": 7,
     "movement": 3,
-    "cost": 100,
+    "cost": 60,
     "uniques": ["Cannot enter ocean tiles", "Never appears as a Barbarian unit"],
+    "upgradesTo": "Trireme",
     "requiredTech": "Sailing",
-    "attackSound": "metalhit"
+    "obsoleteTech": "Astronomy",
+    "attackSound": "nonmetalhit"
   },
   {
-    "name": "Narwhal Cavalry",
-    "uniqueTo": "Atlantis",
-    "replaces": "Trireme",
-    "unitType": "Melee Water",
-    "strength": 9,
-    "movement": 5,
-    "cost": 100,
-    "uniques": ["Can move after attacking"],
-    "promotions": ["Landing Party"],
+    "name": "Galleass",
+    "replaces": "Galley",
+    "uniqueTo": "Cush",
+    "unitType": "Ranged Water",
+    "strength": 7,
+    "rangedStrength": 9,
+    "movement": 3,
+    "cost": 75,
+    "uniques": ["[-1] Movement <in [Ocean] tiles>", "Never appears as a Barbarian unit"],
     "upgradesTo": "Caravel",
     "requiredTech": "Sailing",
     "obsoleteTech": "Astronomy",
-    "attackSound": "metalhit"
+    "attackSound": "arrow"
   },
   {
     "name": "Swordsman",
@@ -261,7 +273,7 @@
     "attackSound": "metalhit"
   },
   {
-    "name": "Catapult",
+    "name": "Trebuchet",
     "unitType": "Siege",
     "movement": 2,
     "strength": 11,
@@ -396,7 +408,7 @@
     "cost": 165,
     "hurryCostModifier": 20,
     "uniques": ["[+50]% Strength <vs [Mounted] units>","Can move after attacking","No defensive terrain bonus","[-25]% Strength <vs cities> <when attacking>"],
-    "requiredTech": "Gunpowder",
+    "requiredTech": "Metallurgy",
     "attackSound": "horse"
   },
   {
@@ -409,7 +421,7 @@
     "cost": 155,
     "hurryCostModifier": 20,
     "uniques": ["[+50]% Strength <vs [Mounted] units>","Can move after attacking","No defensive terrain bonus"],
-    "requiredTech": "Gunpowder",
+    "requiredTech": "Metallurgy",
     "attackSound": "horse"
   },
   { // Great Person
