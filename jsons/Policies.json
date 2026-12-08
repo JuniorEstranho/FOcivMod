@@ -156,7 +156,7 @@
       {
         "name": "Slave Commerce",
         "uniques": ["[+1 Gold] <for every [2] [Slaves]>"]
-        "requires": ["Capitivities"],
+        "requires": ["Captivities"],
         "row": 3,
         "column": 4
       },
