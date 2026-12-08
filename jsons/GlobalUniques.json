@@ -6,6 +6,10 @@
     "[-33]% Production when constructing [all] buildings [in all cities] <when below [0] [Happiness]>",
     "Cannot build [Settler] units <when below [-10] [Happiness]>",
     "Nullifies Growth [in all cities] <when below [-10] [Happiness]>",
+
+    // Stats
+    
+    "Provides [2] [Slaves] <for every [[Puppeted] Cities]> <hidden from users>",
     
     // Homunculus abilities
     "Nullifies Growth [in all cities] <in cities without a [Nursery]> <for [Race: Homunculus] Civilizations> <hidden from users>",
