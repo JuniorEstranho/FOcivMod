@@ -16,16 +16,16 @@
     "movement": 2,
     "cost": 50,
     "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action",
-    "[This Unit] takes [2] damage <upon turn end> <hidden from users>", "Can only heal by pillaging <hidden from users>"],
+      "[This Unit] takes [34] damage <upon build a [All] improvement>", "Can only heal by pillaging <hidden from users>"],
     "requiredTech": "Agriculture"
   },
   {
     "name": "Slave Worker",
     "unitType": "Civilian",
     "movement": 2,
-    "cost": 50,
+    "cost": 46,
     "uniques": ["Can build [Land] improvements on tiles", "Automation is a primary action", "Slave Unit",
-    "[This Unit] takes [1] damage <upon turn end> <hidden from users>", "Can only heal by pillaging <hidden from users>"],
+    "[This Unit] takes [25] damage <upon build a [All] improvement>", "Can only heal by pillaging <hidden from users>"],
     "requiredResource": "Slaves",
     "requiredTech": "Agriculture"
   },
@@ -191,30 +191,6 @@
     "requiredTech": "Horseback Riding",
     "obsoleteTech": "Chivalry",
     "attackSound": "nonmetalhit"
-  },
-  {
-    "name": "Caravan",
-    "unitType": "Civilian",
-    "movement": 2,
-    "cost": 100,
-    "hurryCostModifier": 30,
-    "uniques": ["Can undertake a trade mission with City-State, giving a large sum of gold and [10] Influence", "No Sight","Can only be built","[-33]% Gold from Great Merchant trade missions <hidden from users>","Uncapturable"],
-    "requiredResource": "Trade Routes",
-    "requiredTech": "Animal Husbandry"
-  },
-  {
-    "name": "Battering Ram",
-    "unitType": "Siege",
-    "strength": 8,
-    "movement": 2,
-    "cost": 60,
-    "hurryCostModifier": 10,
-    "uniques": ["[+300]% Strength <vs cities> <when attacking>", "Can only attack [City] units","No defensive terrain bonus","[-25]% Strength <when defending>"],
-    "promotions": ["Cover I"],
-    "upgradesTo": "Trebuchet",    
-    "requiredTech": "The Wheel",
-    "obsoleteTech": "Physics",
-    "attackSound": "metalhit"
   },
   {
     "name": "Catapult",
