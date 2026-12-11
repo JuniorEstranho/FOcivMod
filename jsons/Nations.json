@@ -2,7 +2,7 @@
   {
     "name": "Andalus",
     "leaderName": "Osman",
-    "adjective": ["Oni"],
+    "adjective": ["Andalusian"],
     "startBias": ["Avoid [Forest]", "Avoid [Jungle]"],
     "preferredVictoryType": "Cultural",
     "personality": "Osman",
@@ -76,10 +76,10 @@
 
     "outerColor": [214, 32, 60],
     "innerColor": [255, 255, 255],
-    "uniqueName": "Freed Cities",
+    "uniqueName": "Queen of Four Kingdoms",
     "uniques": ["Race: Lagomorph",
       "[-25]% City-State Influence degradation",
-      "[-50]% Gold cost of acquiring tiles [in all cities]"],
+      "City-State Influence recovers at twice the normal rate"],
     "cities": ["Castehilland","Apple Village","Cheese Hill","Pumpkim Village","Blueberry Town","Squash Hill"]
   },
   {
@@ -139,8 +139,65 @@
     "uniqueName": "Cushan Canoe Captains",
     "uniques": ["Race: Homunculus",
       "[1] Movement point cost to embark <for [All] units>",
-      "[+200]% Strength <for [Embarked] units>"],
+      "[+200]% Strength <for [Embarked] units> <when defending>"],
     "cities": ["Dwash","Mairoh","Sekhoi","Adalih","Walaw","Achish","Adish","Kanish","Hu Hong","Meliokh"]
+  },
+  {
+    "name": "Galician",
+    "leaderName": "Brutus I",
+    "adjective": ["Galician"],
+    "startBias": ["Avoid [Desert]"],
+    "preferredVictoryType": "Domination",
+    "personality": "Brutus I",
+
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "Get your face out my way!",
+    "attacked": "",
+    "denounced": "What you are waiting? C'mon, I still waiting to our battle, do it now.",
+    "defeated": "Well done, You proved to be stronger than me.",
+    "introduction": "Greetings. I am your great friend Brutus.",
+
+    "neutralHello": "",
+    "hateHello": "",
+
+    "tradeRequest": "",
+
+    "outerColor": [239, 222, 198],
+    "innerColor": [105, 54, 35],
+    "uniqueName": "",
+    "uniques": [""],
+    "cities": [""]
+  },
+  {
+    "name": "Mubia",
+    "leaderName": "Sundiata",
+    "adjective": ["Mubian"],
+    "startBias": ["Desert"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Sundiata",
+
+    "startIntroPart1": "",
+    "startIntroPart2": "",
+
+    "declaringWar": "",
+    "attacked": "",
+    "denounced": "",
+    "defeated": "",
+    "introduction": "",
+
+    "neutralHello": "",
+    "hateHello": "",
+
+    "tradeRequest": "",
+
+    "outerColor": [234, 187, 38],
+    "innerColor": [245, 245, 245],
+    "uniqueName": "Golden Freedom",
+    "uniques": ["[+10]% Strength <when fighting units from a Civilization with more Cities than you>",
+      "[+15]% Strength <for [10] turns> <upon losing a city>"],
+    "cities": [""]
   },
   {
     "name": "Ouroborus",
@@ -281,7 +338,8 @@
     "innerColor": [218, 193, 37],
     "uniqueName": "Mountaineers",
     "uniques": ["Race: Oni",
-      "Units ignore terrain costs when moving into any tile with Hills"],
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[-50]% Gold cost of acquiring tiles [in all cities]"],
     "cities": ["Nyang Xi","Koung","Xi Liung","Zhou Hu","Pyong","Zen","Matsu","Okaino","Shen","Lhon","Hu Hong"]
   },
   { // City-States
@@ -296,7 +354,7 @@
 
     "outerColor": [245, 245, 255],
     "innerColor": [39, 105, 222],
-    "uniques": ["[+10]% Strength <when fighting in [Tundra] tiles>", "[+10]% Strength <when fighting in [Tundra] tiles>"],
+    "uniques": ["[+10]% Strength <when fighting in [Tundra] tiles>", "[+10]% Strength <when fighting in [Snow] tiles>"],
     "cities": ["Agartha"]
   },
   {
@@ -309,8 +367,8 @@
     "attacked": "How dare you!",
     "defeated": "The amphibious will fight until death. Sweetie, you not win this war!",
 
-    "outerColor": [67, 101, 168],
-    "innerColor": [134, 93, 164],
+    "outerColor": [94, 191, 220],
+    "innerColor": [123, 54, 183],
     "uniques": ["[{Military} {Land}] units gain the [Amphibious] promotion"],
     "cities": ["Kasanje"]
   },
@@ -342,8 +400,24 @@
 
     "outerColor": [118, 210, 255],
     "innerColor": [238, 157, 37],
-    "uniques": ["[+50]% [Food] [in capital]"],
+    "uniques": ["[+33]% [Food] [in capital]"],
     "cities": ["Carrotnople"]
+  },
+
+  {
+    "name": "Franice city",
+    "adjective": ["Golens"],
+    "cityStateType": "Cultured",
+    "startBias": ["Tundra"],
+
+    "declaringWar": "For a better world, I declare war on you!",
+    "attacked": "The world will see the power of Franice kingdom!",
+    "defeated": "You will pay terrible for this in a other world...",
+
+    "outerColor": [100, 191, 158],
+    "innerColor": [70, 146, 115],
+    "uniques": ["[+10]% Strength <when fighting in [Friendly Land] tiles>"],
+    "cities": ["Franice city"]
   },
   {
     "name": "Spectator",
